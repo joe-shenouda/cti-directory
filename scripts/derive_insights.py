@@ -30,7 +30,8 @@ OUT_MD = ROOT / "docs" / "MARKET-UPDATE-2026-12-30.md"
 
 
 def sha(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    # Hash canonical LF bytes so Windows and Linux checkouts agree.
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def pct(part: int, whole: int) -> float:

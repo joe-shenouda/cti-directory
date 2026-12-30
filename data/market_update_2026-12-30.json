@@ -3,13 +3,13 @@
   "snapshot": "2026-12-30",
   "inputs": {
     "dataset": "data/dataset_dec2026.json",
-    "datasetSha256": "b9f27b1075f229af43c78b092c77b7054539767431ca60e9741404f041ae67a5",
+    "datasetSha256": "e1d4e02b49822c4c3ae7636cab8c4722affaa5aef8debe5be27999322d58c96d",
     "recheck": "data/published_price_recheck_2026-12-30.json",
-    "recheckSha256": "82068a685beaf72adf96466b0f5e86f32eee738018c298b6c59ec20e374f6f9c",
+    "recheckSha256": "c226cf39cabe0efaeef82a34c9b863dacb1be610d0787d4b2d06b3b1661046b0",
     "priceHistory": "data/price_history_dec2026.json",
     "priceHistorySha256": "c21a8ffca59cc62f46d1f86c6c390715a19b20ab4857e700f178f111b5199702",
     "summary": "data/summary_dec2026.json",
-    "summarySha256": "c7d2f38c2ded57c8c3efef4aa813386f49ff33933e56e6947f1af86dcb9d0742"
+    "summarySha256": "0f5fb5b54a7f0d3b792dd0375927e6fc799c579fa2870806596374a17ea93d90"
   },
   "marketUpdate": {
     "snapshot": "2026-12-30",

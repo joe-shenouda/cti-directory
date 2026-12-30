@@ -1,0 +1,1639 @@
+[
+ {
+  "id": 1,
+  "slug": "recorded-future",
+  "url": "https://www.recordedfuture.com/pricing/",
+  "status": 200,
+  "final": "https://www.recordedfuture.com/pricing",
+  "bytes": 13443
+ },
+ {
+  "id": 2,
+  "slug": "crowdstrike-intel",
+  "url": "https://www.crowdstrike.com/en-us/pricing/",
+  "status": 200,
+  "final": "https://www.crowdstrike.com/en-us/pricing/",
+  "bytes": 568886
+ },
+ {
+  "id": 3,
+  "slug": "mandiant",
+  "url": "https://cloud.google.com/security/products/threat-intelligence",
+  "status": 200,
+  "final": "https://cloud.google.com/security/products/threat-intelligence",
+  "bytes": 753854
+ },
+ {
+  "id": 4,
+  "slug": "flashpoint",
+  "url": "https://flashpoint.io/pricing/",
+  "status": 200,
+  "final": "https://flashpoint.io/pricing/",
+  "bytes": 223879
+ },
+ {
+  "id": 5,
+  "slug": "greynoise",
+  "url": "https://www.greynoise.io/plans",
+  "status": 200,
+  "final": "https://www.greynoise.io/plans",
+  "bytes": 56684
+ },
+ {
+  "id": 6,
+  "slug": "virustotal",
+  "url": "https://blog.virustotal.com/2025/10/simpler-access-for-stronger-virustotal.html",
+  "status": 200,
+  "final": "https://blog.virustotal.com/2025/10/simpler-access-for-stronger-virustotal.html",
+  "bytes": 114717
+ },
+ {
+  "id": 7,
+  "slug": "shodan",
+  "url": "https://account.shodan.io/billing",
+  "status": 200,
+  "final": "https://account.shodan.io/billing",
+  "bytes": 22002
+ },
+ {
+  "id": 8,
+  "slug": "abuseipdb",
+  "url": "https://www.abuseipdb.com/pricing",
+  "status": 200,
+  "final": "https://www.abuseipdb.com/pricing",
+  "bytes": 36629
+ },
+ {
+  "id": 9,
+  "slug": "anomali",
+  "url": "https://www.anomali.com/products/threatstream",
+  "status": 200,
+  "final": "https://www.anomali.com/products/threatstream",
+  "bytes": 406006
+ },
+ {
+  "id": 10,
+  "slug": "sentinelone-ti",
+  "url": "https://www.sentinelone.com/platform/singularity-threat-intelligence/",
+  "status": 200,
+  "final": "https://www.sentinelone.com/platform/endpoint-security/",
+  "bytes": 377908
+ },
+ {
+  "id": 11,
+  "slug": "unit42",
+  "url": "https://unit42.paloaltonetworks.com/",
+  "status": 200,
+  "final": "https://unit42.paloaltonetworks.com/",
+  "bytes": 267615
+ },
+ {
+  "id": 12,
+  "slug": "censys",
+  "url": "https://censys.com/resources/pricing/",
+  "status": 200,
+  "final": "https://censys.com/resources/pricing/",
+  "bytes": 161000
+ },
+ {
+  "id": 13,
+  "slug": "rapid7-intsights",
+  "url": "https://www.rapid7.com/products/threat-command/",
+  "status": 200,
+  "final": "https://www.rapid7.com/products/threat-command/",
+  "bytes": 679804
+ },
+ {
+  "id": 14,
+  "slug": "microsoft-defender-ti",
+  "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/mdti-convergence-in-microsoft-sentinel-and-defender-xdr-is-complete/4541279",
+  "status": 200,
+  "final": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/mdti-convergence-in-microsoft-sentinel-and-defender-xdr-is-complete/4541279",
+  "bytes": 527962
+ },
+ {
+  "id": 15,
+  "slug": "cisco-talos",
+  "url": "https://talosintelligence.com/",
+  "status": 200,
+  "final": "https://talosintelligence.com/",
+  "bytes": 92441
+ },
+ {
+  "id": 16,
+  "slug": "threatconnect",
+  "url": "https://www.dataminr.com/",
+  "status": 403,
+  "final": "https://www.dataminr.com/",
+  "bytes": 548
+ },
+ {
+  "id": 17,
+  "slug": "eclecticiq",
+  "url": "https://www.eclecticiq.com/",
+  "status": 200,
+  "final": "https://www.eclecticiq.com/",
+  "bytes": 141348
+ },
+ {
+  "id": 18,
+  "slug": "misp",
+  "url": "https://www.misp-project.org/",
+  "status": 200,
+  "final": "https://www.misp-project.org/",
+  "bytes": 67132
+ },
+ {
+  "id": 19,
+  "slug": "opencti",
+  "url": "https://filigran.io/",
+  "status": 200,
+  "final": "https://filigran.io/",
+  "bytes": 1127233
+ },
+ {
+  "id": 20,
+  "slug": "digital-shadows",
+  "url": "https://reliaquest.com/security-operations-platform/dark-web-and-digital-risk-protection/",
+  "status": 200,
+  "final": "https://reliaquest.com/security-operations-platform/dark-web-and-digital-risk-protection/",
+  "bytes": 122123
+ },
+ {
+  "id": 21,
+  "slug": "zerofox",
+  "url": "https://www.zerofox.com/pricing/",
+  "status": 200,
+  "final": "https://www.zerofox.com/pricing/",
+  "bytes": 324286
+ },
+ {
+  "id": 22,
+  "slug": "cybersixgill",
+  "url": "https://www.bitsight.com/cybersixgill",
+  "status": 403,
+  "final": "https://www.bitsight.com/cybersixgill",
+  "bytes": 5323
+ },
+ {
+  "id": 23,
+  "slug": "kela",
+  "url": "https://www.kelacyber.com/",
+  "status": 200,
+  "final": "https://www.kelacyber.com/",
+  "bytes": 281482
+ },
+ {
+  "id": 24,
+  "slug": "intel-471",
+  "url": "https://www.intel471.com/",
+  "status": 200,
+  "final": "https://www.intel471.com/",
+  "bytes": 137018
+ },
+ {
+  "id": 25,
+  "slug": "group-ib",
+  "url": "https://www.group-ib.com/",
+  "status": 200,
+  "final": "https://www.group-ib.com/",
+  "bytes": 171063
+ },
+ {
+  "id": 26,
+  "slug": "ibm-xforce",
+  "url": "https://www.ibm.com/x-force",
+  "status": 200,
+  "final": "https://www.ibm.com/x-force",
+  "bytes": 276844
+ },
+ {
+  "id": 27,
+  "slug": "kaspersky-tip",
+  "url": "https://opentip.kaspersky.com/",
+  "status": 200,
+  "final": "https://opentip.kaspersky.com/",
+  "bytes": 2853
+ },
+ {
+  "id": 28,
+  "slug": "qualys",
+  "url": "https://www.qualys.com/",
+  "status": 200,
+  "final": "https://www.qualys.com/",
+  "bytes": 811059
+ },
+ {
+  "id": 29,
+  "slug": "trellix",
+  "url": "https://www.trellix.com/platform/threat-intelligence/",
+  "status": "ERR",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.trellix.com', port=443): Read timed out. (read tim"
+ },
+ {
+  "id": 30,
+  "slug": "domaintools",
+  "url": "https://secure.domaintools.com/join/",
+  "status": 200,
+  "final": "https://secure.domaintools.com/join/",
+  "bytes": 16634
+ },
+ {
+  "id": 31,
+  "slug": "securitytrails",
+  "url": "https://securitytrails.com/corp/pricing",
+  "status": 403,
+  "final": "https://securitytrails.com/corp/pricing",
+  "bytes": 5346
+ },
+ {
+  "id": 32,
+  "slug": "alienvault-otx",
+  "url": "https://otx.alienvault.com/",
+  "status": 200,
+  "final": "https://otx.alienvault.com/",
+  "bytes": 8492
+ },
+ {
+  "id": 33,
+  "slug": "cofense",
+  "url": "https://cofense.com/intelligence/",
+  "status": 200,
+  "final": "https://cofense.com/intelligence/",
+  "bytes": 74126
+ },
+ {
+  "id": 34,
+  "slug": "cisa-ais",
+  "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/automated-indicator-sharing-ais",
+  "status": 200,
+  "final": "https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/automated-indicator-sharing-ais",
+  "bytes": 62504
+ },
+ {
+  "id": 35,
+  "slug": "nvd",
+  "url": "https://nvd.nist.gov/",
+  "status": 200,
+  "final": "https://nvd.nist.gov/",
+  "bytes": 2629
+ },
+ {
+  "id": 36,
+  "slug": "mitre-attack",
+  "url": "https://attack.mitre.org/",
+  "status": 200,
+  "final": "https://attack.mitre.org/",
+  "bytes": 1526539
+ },
+ {
+  "id": 37,
+  "slug": "urlhaus",
+  "url": "https://urlhaus.abuse.ch/",
+  "status": 200,
+  "final": "https://urlhaus.abuse.ch/",
+  "bytes": 14003
+ },
+ {
+  "id": 38,
+  "slug": "phishtank",
+  "url": "https://phishtank.org/",
+  "status": 200,
+  "final": "https://phishtank.org/",
+  "bytes": 40621
+ },
+ {
+  "id": 39,
+  "slug": "spamhaus",
+  "url": "https://www.spamhaus.com/",
+  "status": 200,
+  "final": "https://www.spamhaus.com/",
+  "bytes": 838527
+ },
+ {
+  "id": 40,
+  "slug": "anyrun",
+  "url": "https://any.run/plans/",
+  "status": 200,
+  "final": "https://any.run/plans/",
+  "bytes": 927835
+ },
+ {
+  "id": 41,
+  "slug": "hybrid-analysis",
+  "url": "https://www.hybrid-analysis.com/",
+  "status": 200,
+  "final": "https://hybrid-analysis.com/",
+  "bytes": 19555
+ },
+ {
+  "id": 42,
+  "slug": "joe-sandbox",
+  "url": "https://www.joesandbox.com/pricing",
+  "status": 403,
+  "final": "https://www.joesandbox.com/pricing",
+  "bytes": 5397
+ },
+ {
+  "id": 43,
+  "slug": "threatquotient",
+  "url": "https://www.securonix.com/products/securonix-threatq/",
+  "status": 200,
+  "final": "https://www.securonix.com/products/securonix-threatq/",
+  "bytes": 211054
+ },
+ {
+  "id": 44,
+  "slug": "polyswarm",
+  "url": "https://polyswarm.io/",
+  "status": 200,
+  "final": "https://polyswarm.io/",
+  "bytes": 172036
+ },
+ {
+  "id": 45,
+  "slug": "intezer",
+  "url": "https://intezer.com/product/pricing",
+  "status": 200,
+  "final": "https://intezer.com/product/pricing",
+  "bytes": 141884
+ },
+ {
+  "id": 46,
+  "slug": "hatching-triage",
+  "url": "https://tria.ge/",
+  "status": 200,
+  "final": "https://tria.ge/",
+  "bytes": 80885
+ },
+ {
+  "id": 47,
+  "slug": "eset-ti",
+  "url": "https://www.eset.com/us/business/services/threat-intelligence/",
+  "status": 200,
+  "final": "https://www.eset.com/us/business/services/threat-intelligence/",
+  "bytes": 666086
+ },
+ {
+  "id": 48,
+  "slug": "tenable-nessus",
+  "url": "https://www.tenable.com/products/nessus",
+  "status": 200,
+  "final": "https://www.tenable.com/products/nessus",
+  "bytes": 319368
+ },
+ {
+  "id": 49,
+  "slug": "rapid7-insightvm",
+  "url": "https://www.rapid7.com/products/insightvm/",
+  "status": 200,
+  "final": "https://www.rapid7.com/products/insightvm/",
+  "bytes": 492477
+ },
+ {
+  "id": 50,
+  "slug": "forescout",
+  "url": "https://www.forescout.com/",
+  "status": 403,
+  "final": "https://www.forescout.com/",
+  "bytes": 548
+ },
+ {
+  "id": 51,
+  "slug": "claroty",
+  "url": "https://claroty.com/",
+  "status": 200,
+  "final": "https://claroty.com/",
+  "bytes": 348418
+ },
+ {
+  "id": 52,
+  "slug": "nozomi-networks",
+  "url": "https://www.nozominetworks.com/",
+  "status": 200,
+  "final": "https://www.nozominetworks.com/",
+  "bytes": 111944
+ },
+ {
+  "id": 53,
+  "slug": "dragos",
+  "url": "https://www.dragos.com/",
+  "status": 200,
+  "final": "https://www.dragos.com/",
+  "bytes": 261861
+ },
+ {
+  "id": 54,
+  "slug": "securityscorecard",
+  "url": "https://securityscorecard.com/pricing/",
+  "status": 200,
+  "final": "https://securityscorecard.com/pricing/",
+  "bytes": 267794
+ },
+ {
+  "id": 55,
+  "slug": "bitsight",
+  "url": "https://www.bitsight.com/pricing",
+  "status": 403,
+  "final": "https://www.bitsight.com/pricing",
+  "bytes": 5302
+ },
+ {
+  "id": 56,
+  "slug": "upguard",
+  "url": "https://www.upguard.com/pricing/",
+  "status": 200,
+  "final": "https://www.upguard.com/pricing",
+  "bytes": 254380
+ },
+ {
+  "id": 57,
+  "slug": "cycognito",
+  "url": "https://www.cycognito.com/",
+  "status": 200,
+  "final": "https://www.cycognito.com/",
+  "bytes": 211728
+ },
+ {
+  "id": 58,
+  "slug": "bishop-fox",
+  "url": "https://bishopfox.com/services/cosmos",
+  "status": 200,
+  "final": "https://bishopfox.com/services/cosmos",
+  "bytes": 463848
+ },
+ {
+  "id": 59,
+  "slug": "vulncheck",
+  "url": "https://www.vulncheck.com/",
+  "status": 200,
+  "final": "https://www.vulncheck.com/",
+  "bytes": 257699
+ },
+ {
+  "id": 60,
+  "slug": "proofpoint-intel",
+  "url": "https://www.proofpoint.com/us/products/advanced-threat-protection/et-intelligence",
+  "status": 200,
+  "final": "https://www.proofpoint.com/us/products/advanced-threat-protection/et-intelligence",
+  "bytes": 124425
+ },
+ {
+  "id": 61,
+  "slug": "zscaler-threatlabz",
+  "url": "https://www.zscaler.com/blogs?type=security-research",
+  "status": 200,
+  "final": "https://www.zscaler.com/blogs?type=security-research",
+  "bytes": 383658
+ },
+ {
+  "id": 62,
+  "slug": "cloudflare-radar",
+  "url": "https://radar.cloudflare.com/",
+  "status": 403,
+  "final": "https://radar.cloudflare.com/",
+  "bytes": 5351
+ },
+ {
+  "id": 63,
+  "slug": "tenable-ot",
+  "url": "https://www.tenable.com/products/ot-security",
+  "status": 200,
+  "final": "https://www.tenable.com/products/ot-security",
+  "bytes": 304713
+ },
+ {
+  "id": 64,
+  "slug": "spycloud",
+  "url": "https://spycloud.com/pricing/",
+  "status": 200,
+  "final": "https://spycloud.com/pricing/",
+  "bytes": 361563
+ },
+ {
+  "id": 65,
+  "slug": "phishfort",
+  "url": "https://www.phishfort.com/",
+  "status": 200,
+  "final": "https://phishfort.com/",
+  "bytes": 109879
+ },
+ {
+  "id": 66,
+  "slug": "cyware",
+  "url": "https://www.cyware.com/",
+  "status": 200,
+  "final": "https://www.cyware.com/",
+  "bytes": 294648
+ },
+ {
+  "id": 67,
+  "slug": "cisa-kev",
+  "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+  "status": 200,
+  "final": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+  "bytes": 285369
+ },
+ {
+  "id": 68,
+  "slug": "epss",
+  "url": "https://www.first.org/epss/",
+  "status": 200,
+  "final": "https://www.first.org/epss/",
+  "bytes": 26675
+ },
+ {
+  "id": 69,
+  "slug": "vulners",
+  "url": "https://vulners.com/pricing",
+  "status": 200,
+  "final": "https://vulners.com/pricing",
+  "bytes": 257682
+ },
+ {
+  "id": 70,
+  "slug": "patchstack",
+  "url": "https://patchstack.com/pricing/",
+  "status": 200,
+  "final": "https://patchstack.com/pricing/",
+  "bytes": 118229
+ },
+ {
+  "id": 71,
+  "slug": "flare",
+  "url": "https://flare.io/",
+  "status": 200,
+  "final": "https://flare.io/",
+  "bytes": 872503
+ },
+ {
+  "id": 72,
+  "slug": "outpost24",
+  "url": "https://outpost24.com/products/blueliv",
+  "status": 403,
+  "final": "https://outpost24.com/products/blueliv",
+  "bytes": 1395
+ },
+ {
+  "id": 73,
+  "slug": "bolster",
+  "url": "https://bolster.ai/",
+  "status": 403,
+  "final": "https://bolster.ai/",
+  "bytes": 5263
+ },
+ {
+  "id": 74,
+  "slug": "brandshield",
+  "url": "https://www.brandshield.com/",
+  "status": 200,
+  "final": "https://www.brandshield.com/",
+  "bytes": 472104
+ },
+ {
+  "id": 75,
+  "slug": "silobreaker",
+  "url": "https://www.silobreaker.com/",
+  "status": 200,
+  "final": "https://www.silobreaker.com/",
+  "bytes": 249822
+ },
+ {
+  "id": 76,
+  "slug": "constella",
+  "url": "https://constella.ai/",
+  "status": 200,
+  "final": "https://constella.ai/",
+  "bytes": 207723
+ },
+ {
+  "id": 77,
+  "slug": "hudson-rock",
+  "url": "https://www.hudsonrock.com/threat-intelligence",
+  "status": 200,
+  "final": "https://www.hudsonrock.com/threat-intelligence",
+  "bytes": 30635
+ },
+ {
+  "id": 78,
+  "slug": "hibp",
+  "url": "https://haveibeenpwned.com/Subscription",
+  "status": 200,
+  "final": "https://haveibeenpwned.com/Subscription",
+  "bytes": 112559
+ },
+ {
+  "id": 79,
+  "slug": "intelligencex",
+  "url": "https://intelx.io/product",
+  "status": 200,
+  "final": "https://intelx.io/product",
+  "bytes": 38084
+ },
+ {
+  "id": 80,
+  "slug": "darkowl",
+  "url": "https://www.darkowl.com/products-and-use-cases/vision-ui/",
+  "status": 200,
+  "final": "https://www.darkowl.com/products-and-use-cases/vision-ui/",
+  "bytes": 87069
+ },
+ {
+  "id": 81,
+  "slug": "cyble",
+  "url": "https://cyble.com/",
+  "status": 200,
+  "final": "https://cyble.com/",
+  "bytes": 776329
+ },
+ {
+  "id": 82,
+  "slug": "cyjax",
+  "url": "https://www.cyjax.com/",
+  "status": 200,
+  "final": "https://www.cyjax.com/",
+  "bytes": 222231
+ },
+ {
+  "id": 83,
+  "slug": "axur",
+  "url": "https://www.infoblox.com/news/press-releases/infoblox-completes-axur-acquisition-expands-preemptive-security-to-stop-external-threats-at-the-source",
+  "status": 200,
+  "final": "https://www.infoblox.com/news/press-releases/infoblox-completes-axur-acquisition-expands-preemptive-security-to-stop-external-threats-at-the-source",
+  "bytes": 12693
+ },
+ {
+  "id": 84,
+  "slug": "netcraft",
+  "url": "https://www.netcraft.com/",
+  "status": 200,
+  "final": "https://www.netcraft.com/",
+  "bytes": 1257184
+ },
+ {
+  "id": 85,
+  "slug": "memcyco",
+  "url": "https://www.memcyco.com/",
+  "status": 200,
+  "final": "https://www.memcyco.com/",
+  "bytes": 858856
+ },
+ {
+  "id": 86,
+  "slug": "doppel",
+  "url": "https://www.doppel.com/",
+  "status": 200,
+  "final": "https://www.doppel.com/",
+  "bytes": 579828
+ },
+ {
+  "id": 87,
+  "slug": "allure-security",
+  "url": "https://alluresecurity.com/",
+  "status": 200,
+  "final": "https://alluresecurity.com/",
+  "bytes": 203560
+ },
+ {
+  "id": 88,
+  "slug": "fortiguard",
+  "url": "https://www.fortiguard.com/",
+  "status": 200,
+  "final": "https://www.fortiguard.com/",
+  "bytes": 193132
+ },
+ {
+  "id": 89,
+  "slug": "sophos-xops",
+  "url": "https://www.sophos.com/en-us/x-ops",
+  "status": "ERR",
+  "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'De externe host heeft een v"
+ },
+ {
+  "id": 90,
+  "slug": "trend-micro",
+  "url": "https://www.trendaisecurity.com/",
+  "status": 200,
+  "final": "https://www.trendaisecurity.com/en-gb/",
+  "bytes": 614443
+ },
+ {
+  "id": 91,
+  "slug": "checkpoint-research",
+  "url": "https://research.checkpoint.com/",
+  "status": 200,
+  "final": "https://research.checkpoint.com/",
+  "bytes": 147645
+ },
+ {
+  "id": 92,
+  "slug": "fofa",
+  "url": "https://en.fofa.info/vip",
+  "status": 200,
+  "final": "https://en.fofa.info/vip",
+  "bytes": 55138
+ },
+ {
+  "id": 93,
+  "slug": "zoomeye",
+  "url": "https://www.zoomeye.ai/pricing",
+  "status": 200,
+  "final": "https://www.zoomeye.ai/pricing",
+  "bytes": 65996
+ },
+ {
+  "id": 94,
+  "slug": "criminal-ip",
+  "url": "https://search.criminalip.io/pricing",
+  "status": 200,
+  "final": "https://search.criminalip.io/pricing",
+  "bytes": 225589
+ },
+ {
+  "id": 95,
+  "slug": "riskrecon",
+  "url": "https://www.riskrecon.com/",
+  "status": 200,
+  "final": "https://www.riskrecon.com/",
+  "bytes": 148194
+ },
+ {
+  "id": 96,
+  "slug": "tenable-asm",
+  "url": "https://www.tenable.com/products/attack-surface-management",
+  "status": 200,
+  "final": "https://www.tenable.com/products/attack-surface-management",
+  "bytes": 269103
+ },
+ {
+  "id": 97,
+  "slug": "ms-defender-easm",
+  "url": "https://learn.microsoft.com/en-us/azure/external-attack-surface-management/",
+  "status": 200,
+  "final": "https://learn.microsoft.com/en-us/azure/external-attack-surface-management/",
+  "bytes": 36368
+ },
+ {
+  "id": 98,
+  "slug": "hadrian",
+  "url": "https://hadrian.io/pricing",
+  "status": 200,
+  "final": "https://hadrian.io/pricing",
+  "bytes": 144533
+ },
+ {
+  "id": 99,
+  "slug": "detectify",
+  "url": "https://detectify.com/pricing",
+  "status": 200,
+  "final": "https://detectify.com/pricing",
+  "bytes": 207169
+ },
+ {
+  "id": 100,
+  "slug": "intruder",
+  "url": "https://www.intruder.io/pricing",
+  "status": 200,
+  "final": "https://www.intruder.io/pricing",
+  "bytes": 273366
+ },
+ {
+  "id": 101,
+  "slug": "immuniweb",
+  "url": "https://www.immuniweb.com/",
+  "status": 200,
+  "final": "https://www.immuniweb.com/",
+  "bytes": 92406
+ },
+ {
+  "id": 102,
+  "slug": "txone",
+  "url": "https://www.txone.com/",
+  "status": 200,
+  "final": "https://www.txone.com/",
+  "bytes": 219720
+ },
+ {
+  "id": 103,
+  "slug": "radiflow",
+  "url": "https://radiflow.com/",
+  "status": 200,
+  "final": "https://www.radiflow.com/",
+  "bytes": 85298
+ },
+ {
+  "id": 104,
+  "slug": "opswat-scadafence",
+  "url": "https://www.opswat.com/solutions/ot-security",
+  "status": 200,
+  "final": "https://www.opswat.com/solutions",
+  "bytes": 367371
+ },
+ {
+  "id": 105,
+  "slug": "quo-intelligence",
+  "url": "https://quointelligence.eu/",
+  "status": 200,
+  "final": "https://quointelligence.eu/",
+  "bytes": 307160
+ },
+ {
+  "id": 106,
+  "slug": "cybelangel",
+  "url": "https://cybelangel.com/pricing/",
+  "status": 200,
+  "final": "https://cybelangel.com/pricing/",
+  "bytes": 160696
+ },
+ {
+  "id": 107,
+  "slug": "cyfirma",
+  "url": "https://www.cyfirma.com/",
+  "status": 200,
+  "final": "https://www.cyfirma.com/",
+  "bytes": 193059
+ },
+ {
+  "id": 108,
+  "slug": "resecurity",
+  "url": "https://www.resecurity.com/",
+  "status": 200,
+  "final": "https://www.resecurity.com/",
+  "bytes": 148282
+ },
+ {
+  "id": 109,
+  "slug": "groupsense",
+  "url": "https://www.cognyte.com/",
+  "status": 200,
+  "final": "https://www.cognyte.com/",
+  "bytes": 228269
+ },
+ {
+  "id": 110,
+  "slug": "kroll-cyber",
+  "url": "https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/threat-intelligence",
+  "status": 403,
+  "final": "https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/threat-intelligence",
+  "bytes": 5643
+ },
+ {
+  "id": 111,
+  "slug": "phishlabs-fortra",
+  "url": "https://www.fortra.com/products/brand-protection",
+  "status": 200,
+  "final": "https://www.fortra.com/products/brand-protection",
+  "bytes": 650735
+ },
+ {
+  "id": 112,
+  "slug": "sentinel-labs",
+  "url": "https://www.sentinelone.com/labs/",
+  "status": 200,
+  "final": "https://www.sentinelone.com/labs/",
+  "bytes": 263571
+ },
+ {
+  "id": 113,
+  "slug": "team-cymru",
+  "url": "https://www.team-cymru.com/",
+  "status": 200,
+  "final": "https://www.team-cymru.com/",
+  "bytes": 232312
+ },
+ {
+  "id": 114,
+  "slug": "silent-push",
+  "url": "https://www.silentpush.com/",
+  "status": 200,
+  "final": "https://www.silentpush.com/",
+  "bytes": 155487
+ },
+ {
+  "id": 115,
+  "slug": "socradar",
+  "url": "https://socradar.io/pricing/",
+  "status": 200,
+  "final": "https://socradar.io/pricing/",
+  "bytes": 489179
+ },
+ {
+  "id": 116,
+  "slug": "cloudsek",
+  "url": "https://www.cloudsek.com/",
+  "status": 200,
+  "final": "https://www.cloudsek.com/",
+  "bytes": 227947
+ },
+ {
+  "id": 117,
+  "slug": "shadowdragon",
+  "url": "https://shadowdragon.io/",
+  "status": 200,
+  "final": "https://shadowdragon.io/",
+  "bytes": 179429
+ },
+ {
+  "id": 118,
+  "slug": "cyberintelligencehouse",
+  "url": "https://www.cyberintelligencehouse.com/",
+  "status": 200,
+  "final": "https://www.cyberintelligencehouse.com/",
+  "bytes": 9051
+ },
+ {
+  "id": 119,
+  "slug": "reversinglabs",
+  "url": "https://www.reversinglabs.com/products",
+  "status": 200,
+  "final": "https://www.reversinglabs.com/products",
+  "bytes": 204142
+ },
+ {
+  "id": 120,
+  "slug": "yara-rules",
+  "url": "https://github.com/Yara-Rules/rules",
+  "status": 200,
+  "final": "https://github.com/Yara-Rules/rules",
+  "bytes": 308885
+ },
+ {
+  "id": 121,
+  "slug": "yararuleforge",
+  "url": "https://github.com/Neo23x0/yarGen",
+  "status": 200,
+  "final": "https://github.com/Neo23x0/yarGen",
+  "bytes": 309528
+ },
+ {
+  "id": 122,
+  "slug": "dshield",
+  "url": "https://dshield.org/",
+  "status": 200,
+  "final": "https://dshield.org/",
+  "bytes": 31367
+ },
+ {
+  "id": 123,
+  "slug": "malwarebazaar",
+  "url": "https://bazaar.abuse.ch/",
+  "status": 200,
+  "final": "https://bazaar.abuse.ch/",
+  "bytes": 14118
+ },
+ {
+  "id": 124,
+  "slug": "threatfox",
+  "url": "https://threatfox.abuse.ch/",
+  "status": 200,
+  "final": "https://threatfox.abuse.ch/",
+  "bytes": 14678
+ },
+ {
+  "id": 125,
+  "slug": "feodo-tracker",
+  "url": "https://feodotracker.abuse.ch/",
+  "status": 200,
+  "final": "https://feodotracker.abuse.ch/",
+  "bytes": 9504
+ },
+ {
+  "id": 126,
+  "slug": "ssl-blacklist",
+  "url": "https://sslbl.abuse.ch/",
+  "status": 200,
+  "final": "https://sslbl.abuse.ch/",
+  "bytes": 4933
+ },
+ {
+  "id": 127,
+  "slug": "yeti",
+  "url": "https://github.com/yeti-platform/yeti",
+  "status": 200,
+  "final": "https://github.com/yeti-platform/yeti",
+  "bytes": 250138
+ },
+ {
+  "id": 128,
+  "slug": "intelmq",
+  "url": "https://github.com/certtools/intelmq",
+  "status": 200,
+  "final": "https://github.com/certtools/intelmq",
+  "bytes": 270134
+ },
+ {
+  "id": 129,
+  "slug": "telsy",
+  "url": "https://www.telsy.com/",
+  "status": 200,
+  "final": "https://www.telsy.com/",
+  "bytes": 59093
+ },
+ {
+  "id": 130,
+  "slug": "withsecure",
+  "url": "https://www.withsecure.com/",
+  "status": 200,
+  "final": "https://www.withsecure.com/en/",
+  "bytes": 176384
+ },
+ {
+  "id": 131,
+  "slug": "cert-eu",
+  "url": "https://cert.europa.eu/",
+  "status": 200,
+  "final": "https://cert.europa.eu/",
+  "bytes": 19997
+ },
+ {
+  "id": 132,
+  "slug": "bsi-bund",
+  "url": "https://www.bsi.bund.de/",
+  "status": 200,
+  "final": "https://www.bsi.bund.de/DE/Home/home_node.html",
+  "bytes": 151601
+ },
+ {
+  "id": 133,
+  "slug": "anssi",
+  "url": "https://www.ssi.gouv.fr/",
+  "status": 200,
+  "final": "https://www.ssi.gouv.fr/",
+  "bytes": 843
+ },
+ {
+  "id": 134,
+  "slug": "ncsc-uk",
+  "url": "https://www.ncsc.gov.uk/",
+  "status": 200,
+  "final": "https://www.ncsc.gov.uk/",
+  "bytes": 251099
+ },
+ {
+  "id": 135,
+  "slug": "acsc-au",
+  "url": "https://www.cyber.gov.au/",
+  "status": "ERR",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read ti"
+ },
+ {
+  "id": 136,
+  "slug": "ccc-gov-ca",
+  "url": "https://www.cyber.gc.ca/",
+  "status": 200,
+  "final": "https://www.cyber.gc.ca/",
+  "bytes": 6238
+ },
+ {
+  "id": 137,
+  "slug": "jpcert",
+  "url": "https://www.jpcert.or.jp/",
+  "status": 200,
+  "final": "https://www.jpcert.or.jp/",
+  "bytes": 31790
+ },
+ {
+  "id": 138,
+  "slug": "cert-nz",
+  "url": "https://www.cert.govt.nz/",
+  "status": 200,
+  "final": "https://www.ncsc.govt.nz/",
+  "bytes": 59569
+ },
+ {
+  "id": 139,
+  "slug": "circl",
+  "url": "https://www.circl.lu/",
+  "status": 200,
+  "final": "https://www.circl.lu/",
+  "bytes": 17924
+ },
+ {
+  "id": 140,
+  "slug": "shadowserver",
+  "url": "https://www.shadowserver.org/",
+  "status": 200,
+  "final": "https://www.shadowserver.org/",
+  "bytes": 43252
+ },
+ {
+  "id": 141,
+  "slug": "csis",
+  "url": "https://www.csis.com/",
+  "status": 200,
+  "final": "https://www.csis.com/",
+  "bytes": 307149
+ },
+ {
+  "id": 142,
+  "slug": "csirt-cn",
+  "url": "https://www.cert.org.cn/portal/index.htm",
+  "status": 200,
+  "final": "https://www.cert.org.cn/portal/index.htm",
+  "bytes": 47992
+ },
+ {
+  "id": 143,
+  "slug": "krcert",
+  "url": "https://www.krcert.or.kr/",
+  "status": 200,
+  "final": "https://www.krcert.or.kr/",
+  "bytes": 77645
+ },
+ {
+  "id": 144,
+  "slug": "openphish",
+  "url": "https://openphish.com/",
+  "status": 200,
+  "final": "https://openphish.com/",
+  "bytes": 11246
+ },
+ {
+  "id": 145,
+  "slug": "apwg",
+  "url": "https://apwg.org/",
+  "status": 200,
+  "final": "https://apwg.org/",
+  "bytes": 39555
+ },
+ {
+  "id": 146,
+  "slug": "surbl",
+  "url": "https://www.surbl.org/",
+  "status": 200,
+  "final": "https://www.surbl.org/",
+  "bytes": 8643
+ },
+ {
+  "id": 147,
+  "slug": "ipinfo",
+  "url": "https://ipinfo.io/pricing",
+  "status": 200,
+  "final": "https://ipinfo.io/pricing",
+  "bytes": 252945
+ },
+ {
+  "id": 148,
+  "slug": "maxmind",
+  "url": "https://www.maxmind.com/en/pricing",
+  "status": 200,
+  "final": "https://www.maxmind.com/en/pricing",
+  "bytes": 64851
+ },
+ {
+  "id": 149,
+  "slug": "yara-forge",
+  "url": "https://github.com/YARAHQ/yara-forge",
+  "status": 200,
+  "final": "https://github.com/YARAHQ/yara-forge",
+  "bytes": 232991
+ },
+ {
+  "id": 150,
+  "slug": "sigma-rules",
+  "url": "https://github.com/SigmaHQ/sigma",
+  "status": 200,
+  "final": "https://github.com/SigmaHQ/sigma",
+  "bytes": 322862
+ },
+ {
+  "id": 151,
+  "slug": "snort-rules",
+  "url": "https://www.snort.org/products",
+  "status": 200,
+  "final": "https://www.snort.org/products",
+  "bytes": 21280
+ },
+ {
+  "id": 152,
+  "slug": "akamai-soti",
+  "url": "https://www.akamai.com/security-research",
+  "status": 403,
+  "final": "https://www.akamai.com/security-research",
+  "bytes": 387
+ },
+ {
+  "id": 153,
+  "slug": "nsfocus",
+  "url": "https://www.nsfocus.com/",
+  "status": 200,
+  "final": "https://www.nsfocus.com/",
+  "bytes": 466
+ },
+ {
+  "id": 154,
+  "slug": "threatbook",
+  "url": "https://threatbook.io/",
+  "status": 200,
+  "final": "https://threatbook.io/",
+  "bytes": 256242
+ },
+ {
+  "id": 155,
+  "slug": "ransomwhere",
+  "url": "https://ransomwhe.re/",
+  "status": 200,
+  "final": "https://ransomwhe.re/",
+  "bytes": 15141
+ },
+ {
+  "id": 156,
+  "slug": "tor-exit-nodes",
+  "url": "https://check.torproject.org/torbulkexitlist",
+  "status": 200,
+  "final": "https://check.torproject.org/torbulkexitlist",
+  "bytes": 19177
+ },
+ {
+  "id": 157,
+  "slug": "threatfeeds",
+  "url": "https://threatfeeds.io/",
+  "status": 200,
+  "final": "https://threatfeeds.io/",
+  "bytes": 48861
+ },
+ {
+  "id": 158,
+  "slug": "cvedetails",
+  "url": "https://www.cvedetails.com/",
+  "status": 403,
+  "final": "https://www.cvedetails.com/",
+  "bytes": 5289
+ },
+ {
+  "id": 159,
+  "slug": "vulmon",
+  "url": "https://vulmon.com/",
+  "status": 200,
+  "final": "https://vulmon.com/",
+  "bytes": 37665
+ },
+ {
+  "id": 160,
+  "slug": "osv",
+  "url": "https://osv.dev/",
+  "status": 200,
+  "final": "https://osv.dev/",
+  "bytes": 42114
+ },
+ {
+  "id": 161,
+  "slug": "cve",
+  "url": "https://www.cve.org/",
+  "status": 200,
+  "final": "https://www.cve.org/",
+  "bytes": 880
+ },
+ {
+  "id": 162,
+  "slug": "github-advisory",
+  "url": "https://github.com/advisories",
+  "status": 200,
+  "final": "https://github.com/advisories",
+  "bytes": 216140
+ },
+ {
+  "id": 163,
+  "slug": "exploit-db",
+  "url": "https://www.exploit-db.com/",
+  "status": 200,
+  "final": "https://www.exploit-db.com/",
+  "bytes": 174187
+ },
+ {
+  "id": 164,
+  "slug": "metasploit",
+  "url": "https://www.metasploit.com/",
+  "status": 200,
+  "final": "https://www.metasploit.com/",
+  "bytes": 32333
+ },
+ {
+  "id": 165,
+  "slug": "packetstorm",
+  "url": "https://packetstorm.news/",
+  "status": 200,
+  "final": "https://packetstorm.news/",
+  "bytes": 26319
+ },
+ {
+  "id": 166,
+  "slug": "cxsecurity",
+  "url": "https://cxsecurity.com/",
+  "status": 200,
+  "final": "https://cxsecurity.com/",
+  "bytes": 49277
+ },
+ {
+  "id": 167,
+  "slug": "dataplane",
+  "url": "https://dataplane.org/",
+  "status": 200,
+  "final": "https://dataplane.org/",
+  "bytes": 8097
+ },
+ {
+  "id": 168,
+  "slug": "proofpoint-tap",
+  "url": "https://www.proofpoint.com/us/products/email-protection",
+  "status": 200,
+  "final": "https://www.proofpoint.com/us/products/email-protection",
+  "bytes": 769911
+ },
+ {
+  "id": 169,
+  "slug": "vmray",
+  "url": "https://www.vmray.com/products/",
+  "status": 403,
+  "final": "https://www.vmray.com/products/",
+  "bytes": 548
+ },
+ {
+  "id": 170,
+  "slug": "searchlight-cyber",
+  "url": "https://www.slcyber.io/",
+  "status": 200,
+  "final": "https://www.slcyber.io/",
+  "bytes": 821076
+ },
+ {
+  "id": 171,
+  "slug": "s2w",
+  "url": "https://s2w.inc/en",
+  "status": 200,
+  "final": "https://s2w.inc/en",
+  "bytes": 172874
+ },
+ {
+  "id": 172,
+  "slug": "leakix",
+  "url": "https://leakix.net/",
+  "status": 200,
+  "final": "https://leakix.net/",
+  "bytes": 6703
+ },
+ {
+  "id": 173,
+  "slug": "hacknotice",
+  "url": "https://hacknotice.com/pricing-2026/",
+  "status": 200,
+  "final": "https://hacknotice.com/pricing-2026/",
+  "bytes": 229019
+ },
+ {
+  "id": 174,
+  "slug": "enzoic",
+  "url": "https://www.enzoic.com/",
+  "status": 200,
+  "final": "https://www.enzoic.com/",
+  "bytes": 183142
+ },
+ {
+  "id": 175,
+  "slug": "tidal-cyber",
+  "url": "https://www.tidalcyber.com/",
+  "status": 200,
+  "final": "https://www.tidalcyber.com/",
+  "bytes": 226760
+ },
+ {
+  "id": 176,
+  "slug": "cyberowl",
+  "url": "https://cyberowl.io/",
+  "status": 200,
+  "final": "https://cyberowl.io/",
+  "bytes": 235656
+ },
+ {
+  "id": 177,
+  "slug": "csirt-spain",
+  "url": "https://www.ccn-cert.cni.es/",
+  "status": 403,
+  "final": "https://www.ccn-cert.cni.es/",
+  "bytes": 9950
+ },
+ {
+  "id": 178,
+  "slug": "csirt-finland",
+  "url": "https://www.kyberturvallisuuskeskus.fi/",
+  "status": 200,
+  "final": "https://www.kyberturvallisuuskeskus.fi/fi",
+  "bytes": 205018
+ },
+ {
+  "id": 179,
+  "slug": "csirt-sweden",
+  "url": "https://www.cert.se/",
+  "status": 200,
+  "final": "https://www.cert.se/",
+  "bytes": 18854
+ },
+ {
+  "id": 180,
+  "slug": "csirt-switzerland",
+  "url": "https://www.bacs.admin.ch/en/govcert",
+  "status": 200,
+  "final": "https://www.bacs.admin.ch/en/govcert",
+  "bytes": 162898
+ },
+ {
+  "id": 181,
+  "slug": "csirt-ireland",
+  "url": "https://www.ncsc.gov.ie/",
+  "status": 200,
+  "final": "https://www.ncsc.gov.ie/",
+  "bytes": 7820
+ },
+ {
+  "id": 182,
+  "slug": "csirt-denmark",
+  "url": "https://samsik.dk/",
+  "status": 200,
+  "final": "https://samsik.dk/",
+  "bytes": 73434
+ },
+ {
+  "id": 183,
+  "slug": "csirt-poland",
+  "url": "https://cert.pl/",
+  "status": 200,
+  "final": "https://cert.pl/",
+  "bytes": 115360
+ },
+ {
+  "id": 184,
+  "slug": "csirt-czech",
+  "url": "https://www.csirt.cz/en/",
+  "status": 200,
+  "final": "https://www.csirt.cz/en/",
+  "bytes": 11045
+ },
+ {
+  "id": 185,
+  "slug": "csirt-estonia",
+  "url": "https://www.cert.ee/",
+  "status": 200,
+  "final": "https://www.ria.ee/kuberturvalisus/kuberintsidentide-kasitlemine-cert-ee",
+  "bytes": 113734
+ },
+ {
+  "id": 186,
+  "slug": "csirt-ua",
+  "url": "https://cert.gov.ua/",
+  "status": 200,
+  "final": "https://cert.gov.ua/",
+  "bytes": 2380
+ },
+ {
+  "id": 187,
+  "slug": "csirt-il",
+  "url": "https://www.gov.il/en/departments/cert",
+  "status": 403,
+  "final": "https://www.gov.il/en/departments/cert",
+  "bytes": 5339
+ },
+ {
+  "id": 188,
+  "slug": "ctir-gov-br",
+  "url": "https://www.ctir.gov.br/",
+  "status": 200,
+  "final": "https://www.ctir.gov.br/",
+  "bytes": 418
+ },
+ {
+  "id": 189,
+  "slug": "csirt-gob-cl",
+  "url": "https://www.csirt.gob.cl/",
+  "status": 403,
+  "final": "https://csirt.gob.cl/",
+  "bytes": 5286
+ },
+ {
+  "id": 190,
+  "slug": "singcert",
+  "url": "https://www.csa.gov.sg/resources/singcert/",
+  "status": 200,
+  "final": "https://www.csa.gov.sg/resources/singcert/",
+  "bytes": 275341
+ },
+ {
+  "id": 191,
+  "slug": "mycert",
+  "url": "https://www.mycert.org.my/",
+  "status": 403,
+  "final": "https://www.mycert.org.my/",
+  "bytes": 5204
+ },
+ {
+  "id": 192,
+  "slug": "thaicert",
+  "url": "https://www.thaicert.or.th/",
+  "status": 200,
+  "final": "https://www.thaicert.or.th/",
+  "bytes": 224273
+ },
+ {
+  "id": 193,
+  "slug": "hkcert",
+  "url": "https://www.hkcert.org/",
+  "status": 200,
+  "final": "https://www.hkcert.org/",
+  "bytes": 83242
+ },
+ {
+  "id": 194,
+  "slug": "twncert",
+  "url": "https://www.twncert.org.tw/",
+  "status": 403,
+  "final": "https://www.twncert.org.tw/",
+  "bytes": 4549
+ },
+ {
+  "id": 195,
+  "slug": "auscert",
+  "url": "https://www.auscert.org.au/",
+  "status": 200,
+  "final": "https://auscert.org.au/",
+  "bytes": 52543
+ },
+ {
+  "id": 196,
+  "slug": "runzero",
+  "url": "https://www.runzero.com/pricing/",
+  "status": 200,
+  "final": "https://www.runzero.com/pricing/",
+  "bytes": 391055
+ },
+ {
+  "id": 197,
+  "slug": "armis",
+  "url": "https://www.armis.com/",
+  "status": 403,
+  "final": "https://www.armis.com/",
+  "bytes": 5269
+ },
+ {
+  "id": 198,
+  "slug": "cape-sandbox",
+  "url": "https://github.com/kevoreilly/CAPEv2",
+  "status": 200,
+  "final": "https://github.com/kevoreilly/CAPEv2",
+  "bytes": 412544
+ },
+ {
+  "id": 199,
+  "slug": "red-points",
+  "url": "https://www.redpoints.com/",
+  "status": 200,
+  "final": "https://www.redpoints.com/",
+  "bytes": 443048
+ },
+ {
+  "id": 200,
+  "slug": "corsearch",
+  "url": "https://corsearch.com/brand-protection-solutions",
+  "status": 200,
+  "final": "https://corsearch.com/brand-protection-solutions",
+  "bytes": 213994
+ },
+ {
+  "id": 201,
+  "slug": "industrial-defender",
+  "url": "https://www.industrialdefender.com/",
+  "status": 403,
+  "final": "https://www.industrialdefender.com/",
+  "bytes": 5323
+ },
+ {
+  "id": 202,
+  "slug": "urlscan",
+  "url": "https://urlscan.io/pricing/",
+  "status": 200,
+  "final": "https://urlscan.io/pricing/",
+  "bytes": 55766
+ },
+ {
+  "id": 203,
+  "slug": "ctm360",
+  "url": "https://www.ctm360.com/pricing",
+  "status": 200,
+  "final": "https://www.ctm360.com/pricing",
+  "bytes": 1114158
+ },
+ {
+  "id": 204,
+  "slug": "feedly",
+  "url": "https://feedly.com/cybersecurity",
+  "status": 200,
+  "final": "https://feedly.com/i/my",
+  "bytes": 46502
+ },
+ {
+  "id": 205,
+  "slug": "yaraify",
+  "url": "https://yaraify.abuse.ch/",
+  "status": 200,
+  "final": "https://yaraify.abuse.ch/",
+  "bytes": 10566
+ }
+]

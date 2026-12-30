@@ -1,0 +1,25 @@
+{
+ "verified": "2026-12-19",
+ "vendors": 205,
+ "categories": {
+  "Strategic & Geopolitical TI": 56,
+  "Technical IOC Feeds": 56,
+  "Dark Web & Brand Protection": 41,
+  "Attack Surface Management": 24,
+  "Vulnerability & Exploit Intel": 18,
+  "ICS/SCADA Threat Intel": 10
+ },
+ "pricing_models": {
+  "quote": 90,
+  "paid": 4,
+  "freemium": 42,
+  "bundled": 1,
+  "free": 68
+ },
+ "has_free": 108,
+ "has_published_price": 22,
+ "quote_only": 90,
+ "bundled": 1,
+ "paid_published": 4,
+ "tiers": 319
+}

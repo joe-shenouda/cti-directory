@@ -53,7 +53,7 @@ def main():
     check(index.count("<h1") == 1, "index.html has exactly one <h1>")
     for needle in [
         '<link rel="canonical" href="https://www.shenouda.nl/comparison/">',
-        "CTI Directory &amp; Pricing Explorer — December 2026 Update",
+        "CTI Directory &amp; Pricing Explorer: December 2026 Update",
         "source-checked directory of 205",
         'id="statsStrip"', 'id="cardsViewContainer"', 'id="compareDock"', 'id="detailModal"',
         "G-DYDFW7EL6L", "Also published on shenouda.nl", "All 213 projects",

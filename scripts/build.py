@@ -13,7 +13,7 @@ def render_index() -> str:
     dataset = json.loads((ROOT / "data" / "dataset_dec2026.json").read_text(encoding="utf-8"))
     summary = json.loads((ROOT / "data" / "summary_dec2026.json").read_text(encoding="utf-8"))
     script = (
-        "\n/* December 2026 CTI Directory app — data embedded, no network calls. */\nconst DATASET = "
+        "\n/* December 2026 CTI Directory app: data embedded, no network calls. */\nconst DATASET = "
         + json.dumps(dataset, ensure_ascii=False)
         + ";\nconst SUMMARY = "
         + json.dumps(summary, ensure_ascii=False)

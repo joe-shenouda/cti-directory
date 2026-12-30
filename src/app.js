@@ -23,7 +23,7 @@ const DEPLOYMENT_TYPES = [
 const MODEL_META = {
   free:     { label:"Free / open source", icon:"fa-gift", cls:"model-free" },
   freemium: { label:"Free tier + paid", icon:"fa-layer-group", cls:"model-freemium" },
-  paid:     { label:"Paid — published price", icon:"fa-tag", cls:"model-paid" },
+  paid:     { label:"Paid: published price", icon:"fa-tag", cls:"model-paid" },
   quote:    { label:"Quote only", icon:"fa-file-signature", cls:"model-quote" },
   bundled:  { label:"Included in a bundle", icon:"fa-link", cls:"model-bundled" }
 };
@@ -127,7 +127,7 @@ function avatarInitials(name){
 
 function deploymentLabel(k){
   var d = DEPLOYMENT_TYPES.filter(function(x){ return x.key === k; })[0];
-  return d ? d.label : (k || "—");
+  return d ? d.label : (k || "Unknown");
 }
 
 function deploymentIcon(k){
@@ -250,7 +250,7 @@ function renderCards(list){
     var hiddenCount = allTiers.length - visibleTiers.length;
     var tiersHtml = visibleTiers.map(function(t){ return tierBoxHTML(t, false); }).join("");
     if(hiddenCount > 0){
-      tiersHtml += '<button class="btn btn-soft" data-action="inspect" style="width:100%;justify-content:center;font-size:11px;padding:7px 10px"><i class="fa-solid fa-layer-group"></i> + ' + hiddenCount + ' more tier' + (hiddenCount === 1 ? '' : 's') + ' — view all</button>';
+      tiersHtml += '<button class="btn btn-soft" data-action="inspect" style="width:100%;justify-content:center;font-size:11px;padding:7px 10px"><i class="fa-solid fa-layer-group"></i> + ' + hiddenCount + ' more tier' + (hiddenCount === 1 ? '' : 's') + ' · view all</button>';
     }
     return '<div class="card ' + (selected ? 'selected' : '') + '" data-slug="' + escapeHTML(v.slug) + '">' +
       '<div class="card-head">' +

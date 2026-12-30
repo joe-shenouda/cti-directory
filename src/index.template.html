@@ -80,7 +80,7 @@
 <main>
   <div class="update-strip" role="note" aria-label="Update notice">
     <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-    <span><strong>Updated December 2026</strong> · sources checked 19 December 2026</span>
+    <span><strong>December 2026 year-end snapshot</strong> · vendor records verified 19 December 2026 · published-price links rechecked 30 December 2026 (21 of 22 OK, 1 blocked) · <button type="button" class="strip-link" id="marketOpenBtn">Market update &amp; tier matrix</button></span>
   </div>
 
   <div class="filter-panel">
@@ -173,6 +173,9 @@
 <div class="modal-overlay" id="detailModal" aria-hidden="true">
   <div class="modal" style="max-width:860px"></div>
 </div>
+<div class="modal-overlay" id="insightModal" aria-hidden="true">
+  <div class="modal" style="max-width:1040px"></div>
+</div>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
@@ -185,6 +188,7 @@
     <div class="footer-links">
       <a href="https://www.shenouda.nl" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> shenouda.nl</a>
       <a href="https://www.linkedin.com/in/josephshenouda/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      <a href="#" onclick="event.preventDefault();window.CTI.openInsightModal()"><i class="fa-solid fa-chart-line"></i> Market update</a>
       <a href="#" onclick="event.preventDefault();window.CTI.copyFullJSON()"><i class="fa-solid fa-database"></i> Copy dataset</a>
     </div>
     <div class="footer-meta" id="footerMeta">Loaded · 0 vendors indexed</div>

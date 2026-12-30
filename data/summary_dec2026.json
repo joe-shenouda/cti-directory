@@ -21,5 +21,12 @@
  "quote_only": 90,
  "bundled": 1,
  "paid_published": 4,
- "tiers": 319
+ "tiers": 319,
+ "published_price_recheck": {
+  "checked": "2026-12-30",
+  "vendor_count": 22,
+  "ok_count": 21,
+  "blocked_count": 1,
+  "dead_count": 0
+ }
 }

@@ -66,6 +66,8 @@ const refs = {
   detailModal:document.getElementById("detailModal"),
   exportCsvBtn:document.getElementById("exportCsvBtn"),
   copyJsonBtn:document.getElementById("copyJsonBtn"),
+  marketOpenBtn:document.getElementById("marketOpenBtn"),
+  insightModal:document.getElementById("insightModal"),
   footerMeta:document.getElementById("footerMeta")
 };
 
@@ -160,7 +162,7 @@ function renderKPIs(){
     statHTML("fa-gift", "var(--success)", "Free / community tiers", free, "no-cost access listed") +
     statHTML("fa-file-signature", "var(--amber)", "Quote only", quote, "no public list price found") +
     statHTML("fa-layer-group", "var(--purple)", "Plans / tiers documented", tiers, "vendor-named pricing tiers") +
-    statHTML("fa-calendar-check", "var(--pink)", "Last verified", "19 Dec 2026", "all vendor sources checked");
+    statHTML("fa-calendar-check", "var(--pink)", "Last verified", "19 Dec 2026", "pages checked; 22 price links rechecked 30 Dec");
 }
 
 function buildSearchHay(v){
@@ -395,7 +397,12 @@ function openDetailModal(slug){
     detailStat("Published price", v.hasPublishedPrice ? "Yes" : "No", v.hasPublishedPrice ? "free" : "") +
     detailStat("Free tier", v.hasFree ? "Yes" : "No", v.hasFree ? "free" : "") +
     detailStat("Tiers documented", String(v.tierCount)) +
-    detailStat("Last verified", escapeHTML(niceDate(v.verified)));
+    detailStat("Last verified", escapeHTML(niceDate(v.verified))) +
+    (v.priceRecheck ? detailStat("Price link recheck", escapeHTML(niceDate(v.priceRecheck.checked)) + " · " + (v.priceRecheck.state === "ok" ? "HTTP " + v.priceRecheck.httpStatus + " OK" : "Blocked (" + v.priceRecheck.httpStatus + "), unverified"), v.priceRecheck.state === "ok" ? "free" : "custom") : "");
+  var insightData = (typeof INSIGHTS !== "undefined" && INSIGHTS.marketUpdate) ? INSIGHTS.marketUpdate : null;
+  var priceDelta = insightData ? (insightData.documentedPriceDeltas || []).filter(function(d){ return d.slug === v.slug; })[0] : null;
+  var deltaHtml = priceDelta ? '<div class="detail-note"><strong>Documented December 2026 price correction.</strong> ' + escapeHTML(priceDelta.tier) + ": " + escapeHTML(priceDelta.change) + ". " + escapeHTML(priceDelta.note) + "</div>" : "";
+  var recheckHtml = (v.priceRecheck && v.priceRecheck.state !== "ok") ? '<div class="detail-note"><strong>Published-price recheck.</strong> ' + escapeHTML(v.priceRecheck.note || "The pricing page blocked automated access on 30 December 2026; the price remains verified on 19 December 2026.") + "</div>" : "";
   var tiers = (v.tiers || []).map(function(t){ return tierBoxHTML(t, true).replace('class="tier-box ', 'class="detail-tier-card tier-box '); }).join("");
   var solList = (v.solution_types || []).map(function(s){
     return '<span class="solution-pill ' + solutionClass(s) + '">' + escapeHTML(s) + '</span>';
@@ -412,6 +419,7 @@ function openDetailModal(slug){
     '<div class="modal-body">' +
       '<div class="detail-grid">' + stats + '</div>' +
       '<div class="detail-note"><strong>Pricing note.</strong> ' + escapeHTML(v.pricing_note) + '</div>' +
+      deltaHtml + recheckHtml +
       '<div class="detail-section"><div class="detail-section-title"><i class="fa-solid fa-layer-group"></i> Pricing &amp; tiers</div>' + tiers + '</div>' +
       '<div class="detail-section"><div class="detail-section-title"><i class="fa-solid fa-puzzle-piece"></i> Solution types &amp; deployment</div>' +
         '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">' + (solList || '<span class="attr-mini">None specified</span>') + '</div>' +
@@ -432,6 +440,66 @@ function closeDetailModal(){
   refs.detailModal.classList.remove("show");
   refs.detailModal.setAttribute("aria-hidden","true");
   document.body.style.overflow = "";
+}
+
+function closeInsightModal(){
+  if(!refs.insightModal) return;
+  refs.insightModal.classList.remove("show");
+  refs.insightModal.setAttribute("aria-hidden","true");
+  document.body.style.overflow = "";
+}
+
+function moneyCell(value){
+  return value == null ? "n/a" : "$" + Number(value).toLocaleString("en-US", {maximumFractionDigits: 2});
+}
+
+function openInsightModal(){
+  if(!refs.insightModal || typeof INSIGHTS === "undefined" || !INSIGHTS.marketUpdate) return;
+  var m = INSIGHTS.marketUpdate;
+  var cats = m.tierFeatureMatrix || [];
+  var models = m.pricingModelMatrix || [];
+  var deltas = m.documentedPriceDeltas || [];
+  var restructures = m.otherDocumentedCorrections || [];
+  var rc = m.publishedPriceRecheck || {};
+  var stats =
+    detailStat("Vendors indexed", String(m.vendorCount)) +
+    detailStat("Categories", String(m.categoryCount)) +
+    detailStat("Named tiers", String(m.tierCount)) +
+    detailStat("Free / community", m.freeOrCommunityVendors + " (" + m.freeSharePct + "%)", "free") +
+    detailStat("Published prices", m.publishedPriceVendors + " (" + m.numericEntryVendors + " numeric, " + m.fromRateVendors + " from-rates)") +
+    detailStat("Quote only", m.quoteOnlyVendors + " (" + m.quoteSharePct + "%)", "custom") +
+    detailStat("Median numeric entry", moneyCell(m.medianPublishedEntryMonthly)) +
+    detailStat("Price links rechecked", rc.okCount + " of " + rc.vendorCount + " OK, " + rc.blockedCount + " blocked", rc.blockedCount ? "custom" : "free");
+  var catRows = cats.map(function(r){
+    var k = r.tierKinds || {};
+    return "<tr><td><strong>" + escapeHTML(r.category) + "</strong></td><td class=\"num\">" + r.vendors + "</td><td class=\"num\">" + r.sharePct + "%</td><td class=\"num\">" + r.namedTiers + "</td><td class=\"num\">" + Number(r.averageTiersPerVendor).toFixed(2) + "</td><td class=\"num\">" + r.freeOrCommunityVendors + "</td><td class=\"num\">" + r.publishedPriceVendors + "</td><td class=\"num\">" + r.quoteOnlyVendors + "</td><td class=\"num\">" + (k.free || 0) + "</td><td class=\"num\">" + (k.fixed || 0) + "</td><td class=\"num\">" + (k.quote || 0) + "</td><td class=\"num\">" + moneyCell(r.medianPublishedEntryMonthly) + "</td></tr>";
+  }).join("");
+  var modelRows = models.map(function(r){
+    return "<tr><td><strong>" + escapeHTML(r.model) + "</strong></td><td class=\"num\">" + r.vendors + "</td><td class=\"num\">" + r.sharePct + "%</td><td class=\"num\">" + r.namedTiers + "</td><td class=\"num\">" + Number(r.averageTiersPerVendor).toFixed(2) + "</td><td class=\"num\">" + r.freeOrCommunityVendors + "</td><td class=\"num\">" + r.publishedPriceVendors + "</td></tr>";
+  }).join("");
+  var deltaRows = deltas.length ? deltas.map(function(d){
+    return "<tr><td><strong>" + escapeHTML(d.vendor) + "</strong></td><td>" + escapeHTML(d.tier) + "</td><td>" + escapeHTML(d.oldPrice) + "</td><td><strong>" + escapeHTML(d.newPrice) + "</strong></td><td class=\"wrap\">" + escapeHTML(d.note) + "</td></tr>";
+  }).join("") : "<tr><td colspan=\"5\">No numeric price deltas are documented for this snapshot.</td></tr>";
+  var blockedText = (rc.blockedVendors && rc.blockedVendors.length) ? rc.blockedVendors.join(", ") : "none";
+  var restructureHtml = restructures.length ? '<div class="insight-callout"><strong>Other documented corrections without a numeric delta.</strong> ' + restructures.map(function(r){ return escapeHTML(r.vendor) + ": " + escapeHTML(r.note); }).join(" ") + "</div>" : "";
+  refs.insightModal.querySelector(".modal").innerHTML =
+    '<div class="modal-head"><div><h2>December 2026 market update &amp; tier matrix</h2><p>Derived from ' + m.vendorCount + ' vendor records verified ' + escapeHTML(niceDate(m.dataVerified)) + '; published-price links rechecked ' + escapeHTML(niceDate(rc.checked)) + '</p></div>' +
+    '<button class="modal-close" data-close="insight"><i class="fa-solid fa-xmark"></i></button></div>' +
+    '<div class="modal-body"><div class="detail-grid">' + stats + '</div>' +
+    '<p class="insight-intro">Every figure below is computed from <code>data/dataset_dec2026.json</code> by <code>scripts/derive_insights.py</code>. No editorial estimates are added. The 30 December pass rechecked links only; vendor records keep their 19 December 2026 verification date. Blocked on 30 December: ' + escapeHTML(blockedText) + '.</p>' +
+    '<div class="detail-section"><div class="detail-section-title"><i class="fa-solid fa-table-columns"></i> Tier feature matrix by category</div>' +
+    '<div class="insight-table-wrap"><table class="insight-table"><thead><tr><th>Category</th><th class="num">Vendors</th><th class="num">Share</th><th class="num">Named tiers</th><th class="num">Avg tiers</th><th class="num">Free</th><th class="num">Published</th><th class="num">Quote only</th><th class="num">Free tiers</th><th class="num">Fixed tiers</th><th class="num">Quote tiers</th><th class="num">Median entry</th></tr></thead><tbody>' + catRows + '</tbody></table></div>' +
+    '<p class="insight-intro">Median entry uses only vendors with a numeric monthly-equivalent price; n/a means no vendor in that category publishes one. The full 16-column matrix is in docs/MARKET-UPDATE-2026-12-30.md.</p></div>' +
+    '<div class="detail-section"><div class="detail-section-title"><i class="fa-solid fa-tags"></i> Pricing model matrix</div>' +
+    '<div class="insight-table-wrap"><table class="insight-table"><thead><tr><th>Pricing model</th><th class="num">Vendors</th><th class="num">Share</th><th class="num">Named tiers</th><th class="num">Avg tiers</th><th class="num">Free / community</th><th class="num">Published prices</th></tr></thead><tbody>' + modelRows + '</tbody></table></div></div>' +
+    '<div class="detail-section"><div class="detail-section-title"><i class="fa-solid fa-arrow-trend-down"></i> Documented per-vendor price deltas</div>' +
+    '<div class="insight-table-wrap"><table class="insight-table"><thead><tr><th>Vendor</th><th>Tier</th><th>Old figure</th><th>New figure</th><th>Documented note</th></tr></thead><tbody>' + deltaRows + '</tbody></table></div>' +
+    restructureHtml +
+    '<p class="insight-intro">Only corrections with documented old and new figures in a comparable unit appear in the delta table. Source: docs/PRICE-CHANGES.md and data/price_history_dec2026.json. Published prices change; confirm with the vendor before buying.</p></div>' +
+    '</div>';
+  refs.insightModal.classList.add("show");
+  refs.insightModal.setAttribute("aria-hidden","false");
+  document.body.style.overflow = "hidden";
 }
 
 function compareCell(v, key){
@@ -570,6 +638,7 @@ function attachEvents(){
   refs.resetFiltersBtn.addEventListener("click", resetFilters);
   refs.exportCsvBtn.addEventListener("click", exportCSV);
   refs.copyJsonBtn.addEventListener("click", copyFullJSON);
+  if(refs.marketOpenBtn) refs.marketOpenBtn.addEventListener("click", openInsightModal);
   refs.compareBtn.addEventListener("click", openCompareModal);
   refs.dockOpen.addEventListener("click", openCompareModal);
   refs.dockClear.addEventListener("click", clearSelection);
@@ -589,6 +658,7 @@ function attachEvents(){
     if(closeBtn){
       if(closeBtn.dataset.close === "detail") closeDetailModal();
       if(closeBtn.dataset.close === "compare") closeCompareModal();
+      if(closeBtn.dataset.close === "insight") closeInsightModal();
       return;
     }
     if(e.target.closest("a")) return;
@@ -633,9 +703,11 @@ function attachEvents(){
   });
   refs.compareModal.addEventListener("click", function(e){ if(e.target === refs.compareModal) closeCompareModal(); });
   refs.detailModal.addEventListener("click", function(e){ if(e.target === refs.detailModal) closeDetailModal(); });
+  if(refs.insightModal) refs.insightModal.addEventListener("click", function(e){ if(e.target === refs.insightModal) closeInsightModal(); });
   document.addEventListener("keydown", function(e){
     if(e.key === "Escape"){
-      if(refs.detailModal.classList.contains("show")) closeDetailModal();
+      if(refs.insightModal && refs.insightModal.classList.contains("show")) closeInsightModal();
+      else if(refs.detailModal.classList.contains("show")) closeDetailModal();
       else if(refs.compareModal.classList.contains("show")) closeCompareModal();
     }
   });
@@ -661,11 +733,11 @@ function resetFilters(){
 function init(){
   if(window.innerWidth <= 1120){ var eds = document.querySelectorAll(".edition-card"); for(var i=0;i<eds.length;i++){ eds[i].removeAttribute("open"); } }
   populateDropdowns(); populateChipFilters(); renderKPIs(); attachEvents(); render();
-  refs.footerMeta.textContent = "Loaded · " + DATASET.length + " verified vendors · " + SUMMARY.has_published_price + " with published prices or from-rates · verified 19 Dec 2026";
+  refs.footerMeta.textContent = "Loaded · " + DATASET.length + " vendors verified 19 Dec 2026 · " + SUMMARY.has_published_price + " published prices/from-rates rechecked 30 Dec 2026";
   console.log("CTI Directory December 2026 edition ready:", DATASET.length, "vendors");
 }
 
-window.CTI = { resetFilters:resetFilters, exportCSV:exportCSV, copyFullJSON:copyFullJSON, openDetailModal:openDetailModal, openCompareModal:openCompareModal, toggleSelect:toggleSelect, clearSelection:clearSelection };
+window.CTI = { resetFilters:resetFilters, exportCSV:exportCSV, copyFullJSON:copyFullJSON, openDetailModal:openDetailModal, openCompareModal:openCompareModal, openInsightModal:openInsightModal, toggleSelect:toggleSelect, clearSelection:clearSelection };
 
 if(document.readyState === "loading"){ document.addEventListener("DOMContentLoaded", init); } else { init(); }
 

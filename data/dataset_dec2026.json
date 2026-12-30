@@ -130,7 +130,12 @@
   "hasEnterprise": true,
   "tierCount": 3,
   "verified": "2026-12-19",
-  "entry_label": "From $99.99/device/yr"
+  "entry_label": "From $99.99/device/yr",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 3,
@@ -407,7 +412,12 @@
   "hasEnterprise": true,
   "tierCount": 5,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 7,
@@ -514,7 +524,12 @@
   "hasEnterprise": true,
   "tierCount": 6,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 8,
@@ -594,7 +609,12 @@
   "hasEnterprise": true,
   "tierCount": 4,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 9,
@@ -1528,7 +1548,12 @@
   "hasEnterprise": true,
   "tierCount": 3,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 31,
@@ -1595,7 +1620,13 @@
   "hasEnterprise": true,
   "tierCount": 3,
   "verified": "2026-12-19",
-  "entry_label": "From $500/mo"
+  "entry_label": "From $500/mo",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "blocked",
+   "httpStatus": 403,
+   "note": "Bot challenge (403) in both the scripted check and a headless browser; price remains unverified from 19 Dec 2026."
+  }
  },
  {
   "id": 32,
@@ -2351,7 +2382,12 @@
   "hasEnterprise": false,
   "tierCount": 3,
   "verified": "2026-12-19",
-  "entry_label": "From $4,790/yr"
+  "entry_label": "From $4,790/yr",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 49,
@@ -2708,7 +2744,12 @@
   "hasEnterprise": true,
   "tierCount": 4,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 57,
@@ -3304,7 +3345,12 @@
   "hasEnterprise": true,
   "tierCount": 4,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 70,
@@ -3371,7 +3417,12 @@
   "hasEnterprise": true,
   "tierCount": 3,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 71,
@@ -3417,7 +3468,7 @@
   "name": "Outpost24 (Blueliv)",
   "domain": "outpost24.com",
   "category": "Dark Web & Brand Protection",
-  "pricing_url": "https://outpost24.com/products/blueliv",
+  "pricing_url": "https://outpost24.com/products/threat-intelligence-feed/",
   "deployment": "cloud-saa",
   "solution_types": [
    "Brand Protection",
@@ -3441,7 +3492,7 @@
    }
   ],
   "pricing_model": "quote",
-  "pricing_note": "Blueliv is Outpost24's threat intelligence offering. Quote only.",
+  "pricing_note": "Blueliv is Outpost24's threat intelligence offering. Quote only. Product page URL updated 30 December 2026 after the previous Blueliv path returned HTTP 404; quote-only status unchanged on the replacement page, pricing details remain verified 19 December 2026.",
   "hasFree": false,
   "hasPublishedPrice": false,
   "minPaidPrice": null,
@@ -3748,7 +3799,12 @@
   "hasEnterprise": true,
   "tierCount": 5,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 79,
@@ -4346,7 +4402,12 @@
   "hasEnterprise": true,
   "tierCount": 5,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 93,
@@ -4454,7 +4515,12 @@
   "hasEnterprise": true,
   "tierCount": 6,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 94,
@@ -4748,7 +4814,12 @@
   "hasEnterprise": false,
   "tierCount": 4,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 100,
@@ -5441,7 +5512,12 @@
   "hasEnterprise": true,
   "tierCount": 6,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 116,
@@ -6749,7 +6825,12 @@
   "hasEnterprise": true,
   "tierCount": 5,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 148,
@@ -6830,7 +6911,12 @@
   "hasEnterprise": true,
   "tierCount": 4,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 149,
@@ -6969,7 +7055,12 @@
   "hasEnterprise": false,
   "tierCount": 3,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + published rates"
+  "entry_label": "Free tier + published rates",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 152,
@@ -7920,7 +8011,12 @@
   "hasEnterprise": false,
   "tierCount": 6,
   "verified": "2026-12-19",
-  "entry_label": "From $5,000/yr"
+  "entry_label": "From $5,000/yr",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 174,
@@ -8823,7 +8919,12 @@
   "hasEnterprise": false,
   "tierCount": 2,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + published rates"
+  "entry_label": "Free tier + published rates",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "id": 197,
@@ -9119,7 +9220,12 @@
   "hasEnterprise": true,
   "tierCount": 6,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "slug": "ctm360",
@@ -9239,7 +9345,12 @@
   "hasEnterprise": true,
   "tierCount": 7,
   "verified": "2026-12-19",
-  "entry_label": "Free tier + paid plans"
+  "entry_label": "Free tier + paid plans",
+  "priceRecheck": {
+   "checked": "2026-12-30",
+   "state": "ok",
+   "httpStatus": 200
+  }
  },
  {
   "slug": "feedly",

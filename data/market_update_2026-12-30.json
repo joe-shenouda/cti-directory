@@ -1,0 +1,361 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-30",
+  "inputs": {
+    "dataset": "data/dataset_dec2026.json",
+    "datasetSha256": "e1d4e02b49822c4c3ae7636cab8c4722affaa5aef8debe5be27999322d58c96d",
+    "recheck": "data/published_price_recheck_2026-12-30.json",
+    "recheckSha256": "c226cf39cabe0efaeef82a34c9b863dacb1be610d0787d4b2d06b3b1661046b0",
+    "priceHistory": "data/price_history_dec2026.json",
+    "priceHistorySha256": "c21a8ffca59cc62f46d1f86c6c390715a19b20ab4857e700f178f111b5199702",
+    "summary": "data/summary_dec2026.json",
+    "summarySha256": "0f5fb5b54a7f0d3b792dd0375927e6fc799c579fa2870806596374a17ea93d90"
+  },
+  "marketUpdate": {
+    "snapshot": "2026-12-30",
+    "dataVerified": "2026-12-19",
+    "publishedPriceRecheck": {
+      "checked": "2026-12-30",
+      "vendorCount": 22,
+      "numericPriceCount": 20,
+      "fromRateCount": 2,
+      "okCount": 21,
+      "blockedCount": 1,
+      "deadCount": 0,
+      "blockedVendors": [
+        "SecurityTrails"
+      ]
+    },
+    "vendorCount": 205,
+    "categoryCount": 6,
+    "tierCount": 319,
+    "averageTiersPerVendor": 1.56,
+    "pricingModels": {
+      "quote": 90,
+      "free": 68,
+      "freemium": 42,
+      "paid": 4,
+      "bundled": 1
+    },
+    "deployments": {
+      "cloud-saa": 156,
+      "hybrid": 19,
+      "self-hosted": 16,
+      "on-prem": 14
+    },
+    "freeOrCommunityVendors": 108,
+    "freeSharePct": 52.7,
+    "publishedPriceVendors": 22,
+    "numericEntryVendors": 20,
+    "fromRateVendors": 2,
+    "quoteOnlyVendors": 90,
+    "quoteSharePct": 43.9,
+    "bundledVendors": 1,
+    "medianPublishedEntryMonthly": 153.67,
+    "lowestPublishedEntryMonthly": 4.39,
+    "highestPublishedEntryMonthly": 600.0,
+    "cheapestPublishedEntries": [
+      {
+        "vendor": "Have I Been Pwned",
+        "slug": "hibp",
+        "entryLabel": "Free tier + paid plans",
+        "minPaidPrice": 4.39
+      },
+      {
+        "vendor": "Patchstack",
+        "slug": "patchstack",
+        "entryLabel": "Free tier + paid plans",
+        "minPaidPrice": 5
+      },
+      {
+        "vendor": "CrowdStrike Falcon Adversary Intelligence",
+        "slug": "crowdstrike-intel",
+        "entryLabel": "From $99.99/device/yr",
+        "minPaidPrice": 8.33
+      },
+      {
+        "vendor": "ZoomEye",
+        "slug": "zoomeye",
+        "entryLabel": "Free tier + paid plans",
+        "minPaidPrice": 15.83
+      },
+      {
+        "vendor": "AbuseIPDB",
+        "slug": "abuseipdb",
+        "entryLabel": "Free tier + paid plans",
+        "minPaidPrice": 25
+      }
+    ],
+    "dearestPublishedEntries": [
+      {
+        "vendor": "SOCRadar Digital Risk Protection",
+        "slug": "socradar",
+        "entryLabel": "Free tier + paid plans",
+        "minPaidPrice": 600
+      },
+      {
+        "vendor": "UpGuard",
+        "slug": "upguard",
+        "entryLabel": "Free tier + paid plans",
+        "minPaidPrice": 600
+      },
+      {
+        "vendor": "Vulners",
+        "slug": "vulners",
+        "entryLabel": "Free tier + paid plans",
+        "minPaidPrice": 600
+      },
+      {
+        "vendor": "SecurityTrails",
+        "slug": "securitytrails",
+        "entryLabel": "From $500/mo",
+        "minPaidPrice": 500
+      },
+      {
+        "vendor": "CTM360",
+        "slug": "ctm360",
+        "entryLabel": "Free tier + paid plans",
+        "minPaidPrice": 416.67
+      }
+    ],
+    "tierFeatureMatrix": [
+      {
+        "category": "Strategic & Geopolitical TI",
+        "vendors": 56,
+        "sharePct": 27.3,
+        "namedTiers": 63,
+        "averageTiersPerVendor": 1.12,
+        "freeOrCommunityVendors": 34,
+        "freeSharePct": 60.7,
+        "publishedPriceVendors": 0,
+        "quoteOnlyVendors": 22,
+        "bundledVendors": 0,
+        "enterpriseVendors": 25,
+        "tierKinds": {
+          "free": 34,
+          "fixed": 0,
+          "quote": 29,
+          "usage": 0,
+          "included": 0
+        },
+        "medianPublishedEntryMonthly": null,
+        "lowestPublishedEntryMonthly": null
+      },
+      {
+        "category": "Technical IOC Feeds",
+        "vendors": 56,
+        "sharePct": 27.3,
+        "namedTiers": 83,
+        "averageTiersPerVendor": 1.48,
+        "freeOrCommunityVendors": 36,
+        "freeSharePct": 64.3,
+        "publishedPriceVendors": 5,
+        "quoteOnlyVendors": 18,
+        "bundledVendors": 1,
+        "enterpriseVendors": 29,
+        "tierKinds": {
+          "free": 37,
+          "fixed": 11,
+          "quote": 34,
+          "usage": 0,
+          "included": 1
+        },
+        "medianPublishedEntryMonthly": 220.84,
+        "lowestPublishedEntryMonthly": 8.33
+      },
+      {
+        "category": "Dark Web & Brand Protection",
+        "vendors": 41,
+        "sharePct": 20.0,
+        "namedTiers": 69,
+        "averageTiersPerVendor": 1.68,
+        "freeOrCommunityVendors": 11,
+        "freeSharePct": 26.8,
+        "publishedPriceVendors": 4,
+        "quoteOnlyVendors": 29,
+        "bundledVendors": 0,
+        "enterpriseVendors": 38,
+        "tierKinds": {
+          "free": 11,
+          "fixed": 17,
+          "quote": 41,
+          "usage": 0,
+          "included": 0
+        },
+        "medianPublishedEntryMonthly": 416.67,
+        "lowestPublishedEntryMonthly": 4.39
+      },
+      {
+        "category": "Attack Surface Management",
+        "vendors": 24,
+        "sharePct": 11.7,
+        "namedTiers": 64,
+        "averageTiersPerVendor": 2.67,
+        "freeOrCommunityVendors": 13,
+        "freeSharePct": 54.2,
+        "publishedPriceVendors": 10,
+        "quoteOnlyVendors": 9,
+        "bundledVendors": 0,
+        "enterpriseVendors": 22,
+        "tierKinds": {
+          "free": 13,
+          "fixed": 25,
+          "quote": 25,
+          "usage": 1,
+          "included": 0
+        },
+        "medianPublishedEntryMonthly": 69.0,
+        "lowestPublishedEntryMonthly": 15.83
+      },
+      {
+        "category": "Vulnerability & Exploit Intel",
+        "vendors": 18,
+        "sharePct": 8.8,
+        "namedTiers": 30,
+        "averageTiersPerVendor": 1.67,
+        "freeOrCommunityVendors": 14,
+        "freeSharePct": 77.8,
+        "publishedPriceVendors": 3,
+        "quoteOnlyVendors": 2,
+        "bundledVendors": 0,
+        "enterpriseVendors": 7,
+        "tierKinds": {
+          "free": 14,
+          "fixed": 7,
+          "quote": 9,
+          "usage": 0,
+          "included": 0
+        },
+        "medianPublishedEntryMonthly": 399.17,
+        "lowestPublishedEntryMonthly": 5.0
+      },
+      {
+        "category": "ICS/SCADA Threat Intel",
+        "vendors": 10,
+        "sharePct": 4.9,
+        "namedTiers": 10,
+        "averageTiersPerVendor": 1.0,
+        "freeOrCommunityVendors": 0,
+        "freeSharePct": 0.0,
+        "publishedPriceVendors": 0,
+        "quoteOnlyVendors": 10,
+        "bundledVendors": 0,
+        "enterpriseVendors": 10,
+        "tierKinds": {
+          "free": 0,
+          "fixed": 0,
+          "quote": 10,
+          "usage": 0,
+          "included": 0
+        },
+        "medianPublishedEntryMonthly": null,
+        "lowestPublishedEntryMonthly": null
+      }
+    ],
+    "pricingModelMatrix": [
+      {
+        "model": "quote",
+        "vendors": 90,
+        "sharePct": 43.9,
+        "namedTiers": 96,
+        "averageTiersPerVendor": 1.07,
+        "freeOrCommunityVendors": 0,
+        "publishedPriceVendors": 0
+      },
+      {
+        "model": "free",
+        "vendors": 68,
+        "sharePct": 33.2,
+        "namedTiers": 68,
+        "averageTiersPerVendor": 1.0,
+        "freeOrCommunityVendors": 68,
+        "publishedPriceVendors": 0
+      },
+      {
+        "model": "freemium",
+        "vendors": 42,
+        "sharePct": 20.5,
+        "namedTiers": 139,
+        "averageTiersPerVendor": 3.31,
+        "freeOrCommunityVendors": 40,
+        "publishedPriceVendors": 18
+      },
+      {
+        "model": "paid",
+        "vendors": 4,
+        "sharePct": 2.0,
+        "namedTiers": 15,
+        "averageTiersPerVendor": 3.75,
+        "freeOrCommunityVendors": 0,
+        "publishedPriceVendors": 4
+      },
+      {
+        "model": "bundled",
+        "vendors": 1,
+        "sharePct": 0.5,
+        "namedTiers": 1,
+        "averageTiersPerVendor": 1.0,
+        "freeOrCommunityVendors": 0,
+        "publishedPriceVendors": 0
+      }
+    ],
+    "documentedPriceDeltas": [
+      {
+        "slug": "abuseipdb",
+        "vendor": "AbuseIPDB",
+        "tier": "Basic",
+        "oldPrice": "$99 / month",
+        "oldNumeric": 99,
+        "newPrice": "$25 / month",
+        "newNumeric": 25,
+        "currentTierPrice": "$25 / month (or $228 / year)",
+        "unit": "month",
+        "change": "$99 / month → $25 / month",
+        "note": "The old page's $99 Basic price now corresponds to the Premium plan; Basic is $25 per month."
+      },
+      {
+        "slug": "shodan",
+        "vendor": "Shodan",
+        "tier": "Membership",
+        "oldPrice": "$59 one-time",
+        "oldNumeric": 59,
+        "newPrice": "$49 one-time",
+        "newNumeric": 49,
+        "currentTierPrice": "$49 one-time",
+        "unit": "one-time",
+        "change": "$59 one-time → $49 one-time",
+        "note": "Lifetime Membership account upgrade corrected from $59 to $49."
+      },
+      {
+        "slug": "securitytrails",
+        "vendor": "SecurityTrails",
+        "tier": "Professional",
+        "oldPrice": "$99 / month",
+        "oldNumeric": 99,
+        "newPrice": "$500 / month",
+        "newNumeric": 500,
+        "currentTierPrice": "$500 / month",
+        "unit": "month",
+        "change": "$99 / month → $500 / month",
+        "note": "Professional plan corrected from $99 per month to $500 per month; the 30 December link check hit a bot challenge and the figure remains verified 19 December 2026."
+      }
+    ],
+    "otherDocumentedCorrections": [
+      {
+        "slug": "hibp",
+        "vendor": "Have I Been Pwned",
+        "note": "The old $3.50 Personal API price is outdated; Core starts at $4.39 per month billed annually."
+      },
+      {
+        "slug": "snort-rules",
+        "vendor": "Snort Subscriber Ruleset",
+        "note": "The previous $33 per month figure is wrong; Personal is $29.99 per sensor per year and is recorded as a from-rate."
+      },
+      {
+        "slug": "tenable-nessus",
+        "vendor": "Tenable Nessus",
+        "note": "The old $399 per month entry used a different structure; Professional is $4,790 per year."
+      }
+    ]
+  }
+}

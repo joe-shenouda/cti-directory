@@ -46,6 +46,10 @@ The December rebuild rechecked 20 old numeric-price entries: 19 were retained wi
 - Censys, ANY.RUN, GreyNoise, SentinelOne, SecurityScorecard, BitSight, Flashpoint and others no longer carry unsupported numeric prices and are recorded as quote-only or free/community where applicable.
 - Added: urlscan.io, CTM360, Feedly Threat Intelligence and YARAify.
 
+## URL corrections on 30 December 2026
+
+- **Outpost24 (Blueliv)**: the previous product URL `https://outpost24.com/products/blueliv` returned HTTP 404 during the 30 December link check. The record now points to the official replacement page `https://outpost24.com/products/threat-intelligence-feed/`. Quote-only status was unchanged on the replacement page; the record keeps its 19 December 2026 pricing verification date because no price figure was re-verified.
+
 ## Next recheck
 
 Run `python scripts/link_check.py` or wait for the monthly `Link check` workflow. When a vendor price changes, update `data/dataset_dec2026.json` and `data/summary_dec2026.json`, append an entry to this log, run `python scripts/build.py` and `python scripts/check.py`, and mark bot-blocked pages as unverified rather than checked.

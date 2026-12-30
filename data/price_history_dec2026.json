@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-30",
+  "source": "docs/PRICE-CHANGES.md",
+  "note": "Only documented numeric price corrections with a comparable unit are stored here. Other December 2026 corrections changed billing structure or removed unsupported numeric prices and are listed under restructures without a numeric delta.",
+  "deltas": [
+    {
+      "slug": "abuseipdb",
+      "vendor": "AbuseIPDB",
+      "tier": "Basic",
+      "oldPrice": "$99 / month",
+      "oldNumeric": 99,
+      "newPrice": "$25 / month",
+      "newNumeric": 25,
+      "unit": "month",
+      "note": "The old page's $99 Basic price now corresponds to the Premium plan; Basic is $25 per month."
+    },
+    {
+      "slug": "shodan",
+      "vendor": "Shodan",
+      "tier": "Membership",
+      "oldPrice": "$59 one-time",
+      "oldNumeric": 59,
+      "newPrice": "$49 one-time",
+      "newNumeric": 49,
+      "unit": "one-time",
+      "note": "Lifetime Membership account upgrade corrected from $59 to $49."
+    },
+    {
+      "slug": "securitytrails",
+      "vendor": "SecurityTrails",
+      "tier": "Professional",
+      "oldPrice": "$99 / month",
+      "oldNumeric": 99,
+      "newPrice": "$500 / month",
+      "newNumeric": 500,
+      "unit": "month",
+      "note": "Professional plan corrected from $99 per month to $500 per month; the 30 December link check hit a bot challenge and the figure remains verified 19 December 2026."
+    }
+  ],
+  "restructures": [
+    {
+      "slug": "hibp",
+      "vendor": "Have I Been Pwned",
+      "note": "The old $3.50 Personal API price is outdated; Core starts at $4.39 per month billed annually."
+    },
+    {
+      "slug": "snort-rules",
+      "vendor": "Snort Subscriber Ruleset",
+      "note": "The previous $33 per month figure is wrong; Personal is $29.99 per sensor per year and is recorded as a from-rate."
+    },
+    {
+      "slug": "tenable-nessus",
+      "vendor": "Tenable Nessus",
+      "note": "The old $399 per month entry used a different structure; Professional is $4,790 per year."
+    }
+  ]
+}

@@ -913,7 +913,7 @@ table.compare-matrix .feat-list{display:flex;flex-direction:column;gap:4px}
 }
 
 /* ============================================================
-   RESPONSIVE ENHANCEMENTS — TABLET (≤ 1024px)
+   RESPONSIVE ENHANCEMENTS : TABLET (≤ 1024px)
    Refinements between desktop and small tablet
    ============================================================ */
 @media(max-width:1024px){
@@ -931,7 +931,7 @@ table.compare-matrix .feat-list{display:flex;flex-direction:column;gap:4px}
 }
 
 /* ============================================================
-   RESPONSIVE ENHANCEMENTS — SMALL TABLET (≤ 768px)
+   RESPONSIVE ENHANCEMENTS : SMALL TABLET (≤ 768px)
    Cards stack to single column, filter controls reflow
    ============================================================ */
 @media(max-width:768px){
@@ -996,7 +996,7 @@ table.compare-matrix .feat-list{display:flex;flex-direction:column;gap:4px}
 }
 
 /* ============================================================
-   RESPONSIVE ENHANCEMENTS — MOBILE (≤ 560px)
+   RESPONSIVE ENHANCEMENTS : MOBILE (≤ 560px)
    Single-column stack, optimized for portrait phones
    ============================================================ */
 @media(max-width:560px){
@@ -1109,7 +1109,7 @@ table.compare-matrix .feat-list{display:flex;flex-direction:column;gap:4px}
 }
 
 /* ============================================================
-   RESPONSIVE ENHANCEMENTS — ULTRA-NARROW (≤ 380px)
+   RESPONSIVE ENHANCEMENTS : ULTRA-NARROW (≤ 380px)
    iPhone SE 1st gen, Galaxy Fold cover, etc.
    ============================================================ */
 @media(max-width:380px){
@@ -1134,7 +1134,7 @@ table.compare-matrix .feat-list{display:flex;flex-direction:column;gap:4px}
 }
 
 /* ============================================================
-   RESPONSIVE ENHANCEMENTS — LANDSCAPE MOBILE
+   RESPONSIVE ENHANCEMENTS : LANDSCAPE MOBILE
    Compensate for short viewport heights on landscape phones
    ============================================================ */
 @media(max-width:900px) and (orientation:landscape){
@@ -1145,7 +1145,7 @@ table.compare-matrix .feat-list{display:flex;flex-direction:column;gap:4px}
 }
 
 /* ============================================================
-   RESPONSIVE ENHANCEMENTS — PRINT
+   RESPONSIVE ENHANCEMENTS : PRINT
    Black & white friendly for procurement printouts
    ============================================================ */
 @media print{
@@ -1161,7 +1161,7 @@ table.compare-matrix .feat-list{display:flex;flex-direction:column;gap:4px}
 
 
 /* ============================================================
-   OVERFLOW PROTECTION — Prevent horizontal scroll on any width
+   OVERFLOW PROTECTION : Prevent horizontal scroll on any width
    ============================================================ */
 html,body{overflow-x:hidden;max-width:100vw}
 body{position:relative}
@@ -1198,7 +1198,7 @@ main{box-sizing:border-box;overflow-x:hidden}
 .footer-brand,.footer-links,.footer-meta{min-width:0}
 
 /* ============================================================
-   RESPONSIVE ENHANCEMENTS — EXTRA SMALL (≤ 360px)
+   RESPONSIVE ENHANCEMENTS : EXTRA SMALL (≤ 360px)
    Galaxy Fold cover, iPhone SE 1st gen
    ============================================================ */
 @media(max-width:360px){
@@ -1284,7 +1284,7 @@ main{box-sizing:border-box;overflow-x:hidden}
 .edition-more summary{cursor:pointer;color:#e0e7ff;font-size:12.5px;font-weight:700;list-style:none;display:flex;align-items:center;gap:8px}
 .edition-more summary::-webkit-details-marker{display:none}
 .edition-more summary::before{content:"+";display:inline-flex;width:18px;height:18px;align-items:center;justify-content:center;border-radius:50%;background:rgba(129,140,248,.25);color:#e0e7ff;font-size:14px;line-height:1}
-.edition-more[open] summary::before{content:"–"}
+.edition-more[open] summary::before{content:"−"}
 .edition-more-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;margin-top:14px}
 .edition-more h4{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#a5b4fc;margin:0 0 6px}
 .edition-more p{font-size:12px;line-height:1.65;color:#cbd5e1;margin:0 0 11px}
@@ -1334,7 +1334,7 @@ main > .disclaimer-banner{
 details.edition-card summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
 details.edition-card summary::-webkit-details-marker{display:none}
 details.edition-card summary::after{content:"+";color:#a5b4fc;font-size:16px;line-height:1;flex-shrink:0}
-details.edition-card[open] summary::after{content:"–"}
+details.edition-card[open] summary::after{content:"−"}
 .edition-h{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:#a5b4fc;display:flex;align-items:center;gap:7px}
 details.edition-card .edition-h{margin:0}
 details.edition-card summary + ul{margin-top:10px}

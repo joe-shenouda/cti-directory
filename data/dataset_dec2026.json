@@ -15,7 +15,7 @@
    {
     "tier_name": "Core",
     "price": "Contact sales",
-    "billing": "Quote only — 2026 packages",
+    "billing": "Quote only, 2026 packages",
     "kind": "quote",
     "monthly_usd": null,
     "annual_usd": null,
@@ -29,7 +29,7 @@
    {
     "tier_name": "Professional",
     "price": "Contact sales",
-    "billing": "Quote only — 2026 packages",
+    "billing": "Quote only, 2026 packages",
     "kind": "quote",
     "monthly_usd": null,
     "annual_usd": null,
@@ -43,7 +43,7 @@
    {
     "tier_name": "Elite",
     "price": "Contact sales",
-    "billing": "Quote only — 2026 packages",
+    "billing": "Quote only, 2026 packages",
     "kind": "quote",
     "monthly_usd": null,
     "annual_usd": null,
@@ -1940,7 +1940,7 @@
    },
    {
     "tier_name": "Hunter",
-    "price": "Contact us — individual price, billed yearly",
+    "price": "Contact us: individual price, billed yearly",
     "billing": "Yearly; contact sales",
     "kind": "quote",
     "monthly_usd": null,
@@ -1955,7 +1955,7 @@
    },
    {
     "tier_name": "Enterprise Suite",
-    "price": "Contact us — individual price, billed yearly",
+    "price": "Contact us: individual price, billed yearly",
     "billing": "Yearly; contact sales",
     "kind": "quote",
     "monthly_usd": null,
@@ -1970,7 +1970,7 @@
    }
   ],
   "pricing_model": "freemium",
-  "pricing_note": "Community is free. Hunter and Enterprise Suite show 'Individual price / billed yearly — Contact us' on the Dec 2026 plans page; the old $99 Hunter figure is no longer published.",
+  "pricing_note": "Community is free. Hunter and Enterprise Suite show 'Individual price / billed yearly, Contact us' on the Dec 2026 plans page; the old $99 Hunter figure is no longer published.",
   "hasFree": true,
   "hasPublishedPrice": false,
   "minPaidPrice": null,
@@ -3692,7 +3692,7 @@
      "Direct email search; API up to 1,000 RPM",
      "Monitor up to 20 domains",
      "No k-anonymity search, Pwned Passwords API or stealer-log access",
-     "Core 1–5 price from $4.39 to $319/month billed annually"
+     "Core 1 to 5 price from $4.39 to $319/month billed annually"
     ]
    },
    {
@@ -5361,7 +5361,7 @@
     ]
    },
    {
-    "tier_name": "Advanced Dark Web Monitoring — Essential",
+    "tier_name": "Advanced Dark Web Monitoring: Essential",
     "price": "$4,550 / year (or $600 / month)",
     "billing": "Annual or monthly via Stripe",
     "kind": "fixed",
@@ -5376,7 +5376,7 @@
     ]
    },
    {
-    "tier_name": "Advanced Dark Web Monitoring — Business",
+    "tier_name": "Advanced Dark Web Monitoring: Business",
     "price": "$9,100 / year (or $1,145 / month)",
     "billing": "Annual or monthly via Stripe",
     "kind": "fixed",
@@ -5391,7 +5391,7 @@
     ]
    },
    {
-    "tier_name": "Advanced Dark Web Monitoring — Ultimate",
+    "tier_name": "Advanced Dark Web Monitoring: Ultimate",
     "price": "Custom pricing",
     "billing": "Quote",
     "kind": "quote",
@@ -5405,7 +5405,7 @@
     ]
    },
    {
-    "tier_name": "Cyber Threat Intelligence — Essential",
+    "tier_name": "Cyber Threat Intelligence: Essential",
     "price": "$14,750 / year (or $1,625 / month)",
     "billing": "Annual or monthly via Stripe",
     "kind": "fixed",
@@ -6795,7 +6795,7 @@
    },
    {
     "tier_name": "GeoIP Web Service API",
-    "price": "Pay per query: $0.0001–$0.002",
+    "price": "Pay per query: $0.0001 to $0.002",
     "billing": "Prepaid service credits",
     "kind": "usage",
     "monthly_usd": null,
@@ -6823,7 +6823,7 @@
    }
   ],
   "pricing_model": "freemium",
-  "pricing_note": "GeoLite is free; GeoIP databases are $34.83–$135.67+/mo billed annually; web API is pay-per-query; commercial/display licences quote-only.",
+  "pricing_note": "GeoLite is free; GeoIP databases are $34.83 to $135.67+/mo billed annually; web API is pay-per-query; commercial/display licences quote-only.",
   "hasFree": true,
   "hasPublishedPrice": true,
   "minPaidPrice": 34.83,
@@ -7828,7 +7828,7 @@
   ],
   "tiers": [
    {
-    "tier_name": "Breach Claim Response — Starter",
+    "tier_name": "Breach Claim Response: Starter",
     "price": "$5,000 / year",
     "billing": "Annual",
     "kind": "fixed",
@@ -7842,7 +7842,7 @@
     ]
    },
    {
-    "tier_name": "Dark Web Domain Monitoring — 1,000–10,000 employees",
+    "tier_name": "Dark Web Domain Monitoring: 1,000 to 10,000 employees",
     "price": "$25,000 / year",
     "billing": "Annual",
     "kind": "fixed",
@@ -7856,7 +7856,7 @@
     ]
    },
    {
-    "tier_name": "Dark Web Domain Monitoring — 10,000–20,000 employees",
+    "tier_name": "Dark Web Domain Monitoring: 10,000 to 20,000 employees",
     "price": "$55,000 / year",
     "billing": "Annual",
     "kind": "fixed",
@@ -7870,7 +7870,7 @@
     ]
    },
    {
-    "tier_name": "Dark Web Domain Monitoring — 20,000–40,000 employees",
+    "tier_name": "Dark Web Domain Monitoring: 20,000 to 40,000 employees",
     "price": "$90,000 / year",
     "billing": "Annual",
     "kind": "fixed",
@@ -7878,7 +7878,7 @@
     "annual_usd": 90000,
     "is_enterprise_gated": false,
     "features": [
-     "Same monitoring scope at 20k–40k employees",
+     "Same monitoring scope at 20k to 40k employees",
      "Infostealer detection and response",
      "Technical support"
     ]
@@ -7913,7 +7913,7 @@
    }
   ],
   "pricing_model": "paid",
-  "pricing_note": "HackNotice publishes product-line pricing on its 2026 pricing page: Breach Claim Response from $5k/yr, dark-web domain monitoring $25k–$90k/yr, deep research $25k–$52.5k/yr and third-party risk $15k–$120k/yr.",
+  "pricing_note": "HackNotice publishes product-line pricing on its 2026 pricing page: Breach Claim Response from $5k/yr, dark-web domain monitoring $25k to $90k/yr, deep research $25k to $52.5k/yr and third-party risk $15k to $120k/yr.",
   "hasFree": false,
   "hasPublishedPrice": true,
   "minPaidPrice": 416.67,
@@ -9150,7 +9150,7 @@
     ]
    },
    {
-    "tier_name": "External Attack Surface Management — Restricted",
+    "tier_name": "External Attack Surface Management: Restricted",
     "price": "Starts at $5,000 / year+",
     "billing": "Annual; request proposal",
     "kind": "fixed",
@@ -9164,7 +9164,7 @@
     ]
    },
    {
-    "tier_name": "EASM — Basic",
+    "tier_name": "EASM: Basic",
     "price": "Starts at $10,000 / year+",
     "billing": "Annual; request proposal",
     "kind": "fixed",
@@ -9177,7 +9177,7 @@
     ]
    },
    {
-    "tier_name": "EASM — Advanced",
+    "tier_name": "EASM: Advanced",
     "price": "Starts at $25,000 / year+",
     "billing": "Annual; request proposal",
     "kind": "fixed",
@@ -9190,7 +9190,7 @@
     ]
    },
    {
-    "tier_name": "EASM — Enterprise",
+    "tier_name": "EASM: Enterprise",
     "price": "Starts at $50,000 / year+",
     "billing": "Annual; request proposal",
     "kind": "fixed",

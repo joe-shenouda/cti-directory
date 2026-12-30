@@ -18,7 +18,7 @@ Independent, source-checked directory of 205 cyber threat intelligence vendors w
 | Vendors indexed | 205 |
 | Categories | 6: Strategic & Geopolitical TI, Technical IOC Feeds, Dark Web & Brand Protection, Attack Surface Management, Vulnerability & Exploit Intel, ICS/SCADA Threat Intel |
 | Named plans / tiers documented | 319 |
-| Vendors with published paid prices | 22 |
+| Vendors with published paid prices | 22 (20 numeric starting prices and 2 from-rates) |
 | Vendors with free / community access | 108 |
 | Quote-only vendors | 90 |
 | Included in a bundle | 1 |
@@ -45,6 +45,9 @@ Independent, source-checked directory of 205 cyber threat intelligence vendors w
 | `data/url_audit_dec2026.json` | December 2026 vendor URL audit results |
 | `scripts/build.py` | Assembles `index.html` from `src/` and `data/` |
 | `scripts/check.py` | Rebuild comparison, dataset/summary invariants and HTML checks |
+| `scripts/link_check.py` | Owned and vendor pricing URL checker used by the monthly link-check workflow |
+| `docs/PRICE-CHANGES.md` | Price correction log and 30 December 2026 published-price recheck |
+| `data/published_price_recheck_2026-12-30.json` | Per-vendor link status for the 22 published-price/from-rate vendors |
 | `docs/VERIFICATION-2026-12-19.md` | Verification report for the December 2026 edition |
 
 ## Build and test
@@ -55,13 +58,17 @@ python scripts/check.py   # must exit 0
 node --check src/app.js   # syntax check
 ```
 
-GitHub Actions runs the syntax check and `scripts/check.py` on every push and pull request.
+GitHub Actions runs the syntax check and `scripts/check.py` on every push and pull request. A monthly `Link check` workflow runs `scripts/link_check.py` against the owned URLs and all 205 vendor pricing URLs; hard 404/410/451 responses fail, while bot blocks, rate limits and timeouts are reported as blocked or unverified.
 
 ## Dataset and provenance
 
 Each vendor record carries `id`, `slug`, `name`, `domain`, `category`, `pricing_url`, `deployment`, `solution_types`, `pricing_model`, `tiers`, `entry_label`, `minPaidPrice`, `hasFree`, `hasEnterprise`, `hasPublishedPrice`, `tierCount` and `verified`.
 
-The December 2026 rebuild narrowed the list from 450 to 205 CTI-relevant vendors: 105 dead or unreachable URLs were removed during the 19 December 2026 audit, every remaining vendor URL was re-checked, and numeric prices were re-verified against vendor pricing pages. Confirm current pricing with the vendor before relying on a figure. Vendor names and trademarks belong to their owners.
+The December 2026 rebuild narrowed the candidate list from 450 entries to 205 CTI-relevant vendors, dropping out-of-scope listings, duplicates and dead brands; a 450-URL audit had flagged 105 dead or unreachable URLs, and every remaining vendor URL and numeric price was re-checked on 19 December 2026. Confirm current pricing with the vendor before relying on a figure. Vendor names and trademarks belong to their owners.
+
+## Price rechecks
+
+The December 2026 rebuild rechecked 20 old numeric-price entries and recorded the corrections in `docs/PRICE-CHANGES.md`. On 30 December 2026 all 22 vendors with a published price or from-rate were rechecked: 21 pricing pages returned HTTP 200 and SecurityTrails returned a 403 bot challenge, so its figure stays marked unverified for the December 30 pass. The machine-readable result is in `data/published_price_recheck_2026-12-30.json`.
 
 ## License
 

@@ -156,7 +156,7 @@ function renderKPIs(){
   var tiers = SUMMARY.tiers;
   refs.statsStrip.innerHTML =
     statHTML("fa-shield-halved", "var(--primary)", "Vendors indexed", total, "verified CTI-relevant entries") +
-    statHTML("fa-tag", "var(--cyan)", "Published paid prices", pub, "vendor pages with a price or from-rate") +
+    statHTML("fa-tag", "var(--cyan)", "Published paid prices", pub, "20 numeric starting prices, 2 from-rates") +
     statHTML("fa-gift", "var(--success)", "Free / community tiers", free, "no-cost access listed") +
     statHTML("fa-file-signature", "var(--amber)", "Quote only", quote, "no public list price found") +
     statHTML("fa-layer-group", "var(--purple)", "Plans / tiers documented", tiers, "vendor-named pricing tiers") +
@@ -661,7 +661,7 @@ function resetFilters(){
 function init(){
   if(window.innerWidth <= 1120){ var eds = document.querySelectorAll(".edition-card"); for(var i=0;i<eds.length;i++){ eds[i].removeAttribute("open"); } }
   populateDropdowns(); populateChipFilters(); renderKPIs(); attachEvents(); render();
-  refs.footerMeta.textContent = "Loaded · " + DATASET.length + " verified vendors · " + SUMMARY.has_published_price + " with published paid prices · verified 19 Dec 2026";
+  refs.footerMeta.textContent = "Loaded · " + DATASET.length + " verified vendors · " + SUMMARY.has_published_price + " with published prices or from-rates · verified 19 Dec 2026";
   console.log("CTI Directory December 2026 edition ready:", DATASET.length, "vendors");
 }
 

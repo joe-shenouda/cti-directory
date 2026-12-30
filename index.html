@@ -1410,6 +1410,32 @@ details.edition-card summary + ul{margin-top:10px}
 .update-strip strong{color:var(--text-main);font-weight:700}
 @media(max-width:560px){.update-strip{font-size:11.5px;padding:9px 12px;margin-bottom:12px}}
 
+/* Project links in the header (GitHub + project page) */
+.brand-sub{flex-wrap:wrap;row-gap:4px}
+.header-links{display:inline-flex;align-items:center;gap:6px}
+.header-links a{
+  display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;
+  font-size:11px;font-weight:600;line-height:1.5;text-decoration:none;
+  color:var(--primary);background:var(--primary-light);border:1px solid var(--primary-border);
+  transition:background .15s ease,border-color .15s ease;
+}
+.header-links a:hover{background:var(--bg-base);border-color:var(--primary);text-decoration:none}
+.header-links a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+@media(max-width:560px){
+  .brand-sub{display:flex;gap:6px;margin-top:2px}
+  .brand-sub .brand-badge,.brand-sub .author-pill{display:none}
+  .header-links a{font-size:10.5px;padding:2px 7px}
+}
+@media(max-width:380px){
+  .header-links{gap:4px}
+  .header-links a{font-size:10px;padding:2px 6px}
+  .header-links svg{width:11px;height:11px}
+}
+
+/* Let the brand shrink so the new header project links never push the actions off-screen. */
+.brand{flex:1 1 auto;min-width:0}
+.brand-text{flex:1 1 auto;min-width:0}
+.header-actions{flex:0 0 auto}
 </style>
 <body><h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">CTI Directory &amp; Pricing Explorer: December 2026 Update</h1>
 <div id="toast" class="toast" role="status" aria-live="polite">
@@ -1431,6 +1457,10 @@ details.edition-card summary + ul{margin-top:10px}
             <span class="sep"></span>
             <a href="https://www.linkedin.com/in/josephshenouda/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
           </span>
+          <nav class="header-links" aria-label="Project links">
+            <a href="https://github.com/joe-shenouda/cti-directory" target="_blank" rel="noopener noreferrer" aria-label="CTI Directory on GitHub"><svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+            <a href="https://www.shenouda.nl/cti-directory/" aria-label="CTI Directory project page"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>Project page</a>
+          </nav>
         </div>
       </div>
     </div>
@@ -1726,7 +1756,7 @@ function renderKPIs(){
   var tiers = SUMMARY.tiers;
   refs.statsStrip.innerHTML =
     statHTML("fa-shield-halved", "var(--primary)", "Vendors indexed", total, "verified CTI-relevant entries") +
-    statHTML("fa-tag", "var(--cyan)", "Published paid prices", pub, "vendor pages with a price or from-rate") +
+    statHTML("fa-tag", "var(--cyan)", "Published paid prices", pub, "20 numeric starting prices, 2 from-rates") +
     statHTML("fa-gift", "var(--success)", "Free / community tiers", free, "no-cost access listed") +
     statHTML("fa-file-signature", "var(--amber)", "Quote only", quote, "no public list price found") +
     statHTML("fa-layer-group", "var(--purple)", "Plans / tiers documented", tiers, "vendor-named pricing tiers") +
@@ -2231,7 +2261,7 @@ function resetFilters(){
 function init(){
   if(window.innerWidth <= 1120){ var eds = document.querySelectorAll(".edition-card"); for(var i=0;i<eds.length;i++){ eds[i].removeAttribute("open"); } }
   populateDropdowns(); populateChipFilters(); renderKPIs(); attachEvents(); render();
-  refs.footerMeta.textContent = "Loaded · " + DATASET.length + " verified vendors · " + SUMMARY.has_published_price + " with published paid prices · verified 19 Dec 2026";
+  refs.footerMeta.textContent = "Loaded · " + DATASET.length + " verified vendors · " + SUMMARY.has_published_price + " with published prices or from-rates · verified 19 Dec 2026";
   console.log("CTI Directory December 2026 edition ready:", DATASET.length, "vendors");
 }
 
